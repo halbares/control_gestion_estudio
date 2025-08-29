@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material de Estudio: Semana 3 - Control de Gestión</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+            border-bottom: 2px solid #27ae60;
+            padding-bottom: 10px;
+        }
+        h1 { font-size: 2.5em; }
+        h2 { font-size: 2em; }
+        h3 { font-size: 1.5em; border-bottom-style: dashed; border-bottom-width: 1px; }
+        h4 { font-size: 1.2em; border-bottom: none; color: #2980b9;}
+        .info-box {
+            background-color: #e8f6ef;
+            border-left: 5px solid #27ae60;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .info-box h3 {
+            margin-top: 0;
+            color: #16a085;
+            border-bottom: none;
+        }
+        .quiz-section {
+            margin-top: 40px;
+        }
+        .question {
+            margin-bottom: 30px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .question p {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .options {
+            list-style-type: none;
+            padding: 0;
+        }
+        .options li {
+            padding: 8px 0;
+        }
+        details {
+            margin-top: 15px;
+            background-color: #f1f1f1;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #27ae60;
+        }
+        .explanation {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #dff0d8;
+            border: 1px solid #d6e9c6;
+            border-radius: 4px;
+            color: #3c763d;
+        }
+        .explanation .correct-answer {
+            font-weight: bold;
+        }
+        .flex-container {
+            display: flex;
+            gap: 20px;
+        }
+        .flex-child {
+            flex: 1;
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+            padding: 10px 0;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+        .navigation a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .navigation a:hover {
+            background-color: #eaf5fb;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navigation">
+        <a href="semana_2_estudio.html">&larr; Semana 2</a>
+        <a href="index.html">Página Principal</a>
+        <a href="semana_4_estudio.html">Semana 4 &rarr;</a>
+    </div>
+
+    <h1>Material de Estudio: Semana 3</h1>
+    <h2>Planificación Estratégica y Objetivos Organizacionales</h2>
+
+    <p>La planificación estratégica es el proceso mediante el cual una organización define su dirección a largo plazo y toma decisiones sobre cómo asignar sus recursos para perseguir esta estrategia. Es la piedra angular sobre la que se construye el control de gestión, ya que sin un plan claro, no hay nada que controlar.</p>
+
+    <h3>1. Fundamentos de la Planificación</h3>
+    <p>Planificar es un proceso reflexivo, formal y sistemático que busca minimizar riesgos y aumentar la efectividad de la organización. Sus propósitos fundamentales son:</p>
+    <ul>
+        <li><strong>Protector:</strong> Minimiza riesgos e incertidumbre al obligar a la organización a mirar hacia el futuro y anticipar cambios.</li>
+        <li><strong>Afirmativo:</strong> Incrementa la efectividad al coordinar los esfuerzos de todos los miembros hacia metas comunes.</li>
+    </ul>
+    
+    <div class="info-box">
+        <h3>Debilidades de la Planificación</h3>
+        <p>La planificación no está exenta de riesgos. Puede producir <strong>rigidez</strong>, ahogar la <strong>creatividad y la intuición</strong> si se vuelve demasiado burocrática, y puede centrar la atención en la competencia actual en lugar de en la supervivencia futura si no se gestiona correctamente.</p>
+    </div>
+
+    <h4>Elementos de la Planificación</h4>
+    <p>El proceso de planificación se compone de varios elementos jerárquicos:</p>
+    <ul>
+        <li><strong>Misión:</strong> Es la razón de ser de la empresa. Define su propósito fundamental y su rol en el entorno.</li>
+        <li><strong>Objetivos:</strong> Son los resultados deseados que se derivan de la misión. Son más amplios y cualitativos.</li>
+        <li><strong>Metas:</strong> Son la cuantificación de los objetivos. Son específicas, medibles, alcanzables, relevantes y con un plazo definido (SMART).</li>
+        <li><strong>Estrategias:</strong> Son los grandes planes de acción diseñados para alcanzar las metas y objetivos.</li>
+        <li><strong>Planes, Políticas, Programas, Procedimientos y Presupuestos:</strong> Son herramientas cada vez más específicas que detallan cómo se implementará la estrategia.</li>
+    </ul>
+
+    <h3>2. El Proceso de Planificación Estratégica</h3>
+    <p>Este proceso se puede desglosar en varias etapas clave, que a menudo se apoyan en modelos y herramientas de análisis.</p>
+
+    <h4>Etapa 1: Crear la Estrategia (Análisis)</h4>
+    <p>Aquí es donde la organización analiza su situación para tomar decisiones informadas. Las herramientas más comunes son:</p>
+    
+    <div class="flex-container">
+        <div class="flex-child">
+            <h4>Análisis FODA (SWOT)</h4>
+            <p>Evalúa el entorno interno y externo de la empresa.</p>
+            <ul>
+                <li><strong>F</strong>ortalezas (Interno, Positivo): Capacidades internas que ayudan a la empresa.</li>
+                <li><strong>O</strong>portunidades (Externo, Positivo): Factores externos que la empresa puede aprovechar.</li>
+                <li><strong>D</strong>ebilidades (Interno, Negativo): Limitaciones internas que obstaculizan el desempeño.</li>
+                <li><strong>A</strong>menazas (Externo, Negativo): Factores externos que podrían perjudicar a la empresa.</li>
+            </ul>
+        </div>
+        <div class="flex-child">
+            <h4>Análisis PEST</h4>
+            <p>Se enfoca en analizar el macroentorno externo.</p>
+            <ul>
+                <li><strong>P</strong>olítico: Leyes, regulaciones, estabilidad del gobierno.</li>
+                <li><strong>E</strong>conómico: Inflación, tasas de interés, crecimiento económico.</li>
+                <li><strong>S</strong>ociocultural: Tendencias demográficas, valores culturales, hábitos de consumo.</li>
+                <li><strong>T</strong>ecnológico: Innovaciones, automatización, nuevos descubrimientos.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h4>Etapas 2 a 6: Planear, Alinear, Operar, Controlar y Adaptar</h4>
+    <p>Una vez definida la estrategia, el ciclo continúa:</p>
+    <ul>
+        <li><strong>Planear la estrategia:</strong> Traducir la estrategia en objetivos e indicadores concretos (usando herramientas como el Balanced Scorecard).</li>
+        <li><strong>Alinear la organización:</strong> Comunicar la estrategia y vincular las metas de las unidades de negocio y de los empleados con los objetivos corporativos.</li>
+        <li><strong>Planear la operación:</strong> Desarrollar planes operativos y presupuestos que reflejen la estrategia.</li>
+        <li><strong>Controlar y aprender:</strong> Revisar el desempeño, comparar con el plan y aprender de los resultados.</li>
+        <li><strong>Probar y adaptar:</strong> Evaluar si la estrategia sigue siendo válida y hacer los ajustes necesarios.</li>
+    </ul>
+
+    <div class="info-box">
+        <h3>El Balanced Scorecard (Cuadro de Mando Integral)</h3>
+        <p>Es una metodología clave para traducir la estrategia en acción. Propone ver el desempeño de la organización desde cuatro perspectivas equilibradas, no solo la financiera:</p>
+        <ol>
+            <li><strong>Perspectiva Financiera:</strong> ¿Cómo nos ven nuestros accionistas? (Ej: rentabilidad, valor añadido).</li>
+            <li><strong>Perspectiva del Cliente:</strong> ¿Cómo nos ven nuestros clientes? (Ej: satisfacción, cuota de mercado).</li>
+            <li><strong>Perspectiva de Procesos Internos:</strong> ¿En qué procesos debemos ser excelentes? (Ej: calidad, tiempo de respuesta, coste).</li>
+            <li><strong>Perspectiva de Aprendizaje y Crecimiento:</strong> ¿Cómo podemos seguir mejorando y creando valor? (Ej: satisfacción de empleados, disponibilidad de información).</li>
+        </ol>
+    </div>
+
+    <h3>3. Objetivos Organizacionales Intrínsecos</h3>
+    <p>Independientemente de la voluntad de los directivos, toda organización con fines de lucro persigue tres objetivos fundamentales e interrelacionados:</p>
+    <ul>
+        <li><strong>Supervivencia:</strong> Es el objetivo más básico. Para sobrevivir, una empresa debe generar utilidades que le permitan reinvertir y seguir operando. La supervivencia se ve amenazada por factores como el producto (ciclo de vida), el mercado, la competencia, el capital (costo, falta de él) y el personal.</li>
+        <li><strong>Utilidad (Rentabilidad):</strong> Es el resultado positivo que permite la supervivencia y el crecimiento. Se mide con indicadores como la rentabilidad sobre ventas, económica (ROA), financiera (ROE) y sobre la inversión (ROI).</li>
+        <li><strong>Crecimiento:</strong> Es la expansión de la empresa. Permite obtener economías de escala, mayor poder de mercado y reduce el riesgo. El crecimiento se financia con las utilidades reinvertidas.</li>
+    </ul>
+    <p>La relación es un ciclo: la <strong>utilidad</strong> permite la <strong>supervivencia</strong>, la cual a su vez permite la reinversión para el <strong>crecimiento</strong>, y este crecimiento debería generar más <strong>utilidades</strong> futuras.</p>
+
+    <div class="quiz-section">
+        <h2>Prueba de Autoevaluación</h2>
+        <p>Comprueba tus conocimientos sobre los conceptos de la Semana 3.</p>
+        <ol>
+            <li class="question">
+                <p>1. ¿Cuál es la diferencia fundamental entre un objetivo y una meta?</p>
+                <ul class="options">
+                    <li>a) No hay ninguna diferencia, son sinónimos.</li>
+                    <li>b) El objetivo es cuantitativo y la meta es cualitativa.</li>
+                    <li>c) La meta es la expresión específica y cuantificable de un objetivo más general.</li>
+                    <li>d) La meta define la misión de la empresa y el objetivo los planes de acción.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La meta es la expresión específica y cuantificable de un objetivo más general.</p>
+                        <p><strong>Explicación:</strong> Un objetivo puede ser "mejorar la satisfacción del cliente". Una meta derivada de ese objetivo sería "aumentar la puntuación de satisfacción del cliente de 8 a 8.5 en los próximos 6 meses". La meta hace que el objetivo sea medible y tangible.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>2. En un análisis FODA, la fuerte lealtad de los clientes de una empresa se considera una:</p>
+                <ul class="options">
+                    <li>a) Fortaleza.</li>
+                    <li>b) Oportunidad.</li>
+                    <li>c) Debilidad.</li>
+                    <li>d) Amenaza.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Fortaleza.</p>
+                        <p><strong>Explicación:</strong> Es un atributo positivo e interno de la organización. Es una capacidad que la empresa posee y que le da una ventaja sobre sus competidores.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>3. La perspectiva del Balanced Scorecard que se pregunta "¿En qué procesos debemos ser excelentes?" es la perspectiva:</p>
+                <ul class="options">
+                    <li>a) Financiera.</li>
+                    <li>b) Del Cliente.</li>
+                    <li>c) De Procesos Internos.</li>
+                    <li>d) De Aprendizaje y Crecimiento.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> De Procesos Internos.</p>
+                        <p><strong>Explicación:</strong> Esta perspectiva se enfoca en identificar y mejorar los procesos operativos y de gestión que son críticos para satisfacer al cliente y alcanzar los objetivos financieros, como la calidad, la eficiencia y la innovación en los procesos.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>4. ¿Cuál de los siguientes NO es uno de los tres objetivos organizacionales intrínsecos?</p>
+                <ul class="options">
+                    <li>a) Supervivencia.</li>
+                    <li>b) Maximización de la felicidad del empleado.</li>
+                    <li>c) Utilidad.</li>
+                    <li>d) Crecimiento.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Maximización de la felicidad del empleado.</p>
+                        <p><strong>Explicación:</strong> Aunque la felicidad del empleado es importante (y a menudo se mide en la perspectiva de Aprendizaje y Crecimiento), los tres objetivos económicos fundamentales que aseguran la viabilidad de la empresa a largo plazo son la supervivencia, la utilidad y el crecimiento.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>5. Un plan que se diseña para una actividad o proyecto específico y que no se repite, como la construcción de una nueva fábrica, se denomina:</p>
+                <ul class="options">
+                    <li>a) Política.</li>
+                    <li>b) Procedimiento.</li>
+                    <li>c) Programa.</li>
+                    <li>d) Regla.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Programa.</p>
+                        <p><strong>Explicación:</strong> Un programa es un conjunto de planes de una sola vez, diseñado para coordinar un proyecto complejo y de gran envergadura que tiene un principio y un fin definidos.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>6. El propósito "afirmativo" de la planificación se refiere a:</p>
+                <ul class="options">
+                    <li>a) Minimizar los riesgos y la incertidumbre del futuro.</li>
+                    <li>b) Incrementar la efectividad de la organización mediante la coordinación.</li>
+                    <li>c) Asegurar que la empresa cumpla con todas las leyes.</li>
+                    <li>d) Afirmar la autoridad de la alta dirección.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Incrementar la efectividad de la organización mediante la coordinación.</p>
+                        <p><strong>Explicación:</strong> El propósito afirmativo o proactivo de la planificación es hacer que las cosas sucedan de la mejor manera posible, asegurando que todos los esfuerzos de la organización estén alineados y trabajen en conjunto para lograr los objetivos.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>7. En un análisis PEST, un aumento en la tasa de inflación del país se clasificaría como un factor:</p>
+                <ul class="options">
+                    <li>a) Político.</li>
+                    <li>b) Económico.</li>
+                    <li>c) Sociocultural.</li>
+                    <li>d) Tecnológico.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Económico.</p>
+                        <p><strong>Explicación:</strong> La inflación es una variable macroeconómica clave que afecta los costos, los precios y el poder adquisitivo, por lo que pertenece a la dimensión económica del análisis del entorno.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>8. La relación cíclica entre los objetivos intrínsecos es:</p>
+                <ul class="options">
+                    <li>a) Crecimiento -> Supervivencia -> Utilidad.</li>
+                    <li>b) Supervivencia -> Crecimiento -> Utilidad.</li>
+                    <li>c) Utilidad -> Supervivencia -> Crecimiento -> Más Utilidad.</li>
+                    <li>d) Son objetivos independientes y no tienen relación.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Utilidad -> Supervivencia -> Crecimiento -> Más Utilidad.</p>
+                        <p><strong>Explicación:</strong> La empresa necesita utilidades para poder sobrevivir. La supervivencia le permite reinvertir esas utilidades para crecer. El crecimiento, a su vez, debería generar mayores utilidades en el futuro, reiniciando el ciclo.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>9. ¿Qué herramienta de planificación estratégica se utiliza para comunicar visualmente la estrategia a toda la organización, mostrando relaciones de causa y efecto entre los objetivos?</p>
+                <ul class="options">
+                    <li>a) Análisis FODA.</li>
+                    <li>b) Presupuesto maestro.</li>
+                    <li>c) Mapa Estratégico.</li>
+                    <li>d) Análisis PEST.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Mapa Estratégico.</p>
+                        <p><strong>Explicación:</strong> El Mapa Estratégico es un componente clave de la metodología Balanced Scorecard. Es un diagrama que representa visualmente la estrategia de una organización, conectando los objetivos de las cuatro perspectivas en una cadena de causa-efecto.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>10. La falta de capital de trabajo y un alto costo de capital son amenazas para el objetivo de:</p>
+                <ul class="options">
+                    <li>a) Crecimiento.</li>
+                    <li>b) Supervivencia.</li>
+                    <li>c) Innovación.</li>
+                    <li>d) Satisfacción del cliente.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Supervivencia.</p>
+                        <p><strong>Explicación:</strong> Estos son factores críticos relacionados con el capital. La falta de capital de trabajo impide las operaciones diarias y un costo de capital muy alto puede hacer que la empresa no sea rentable, llevando a ambos problemas a amenazar la existencia misma de la empresa.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>11. Una "política" en el contexto de la planificación es:</p>
+                <ul class="options">
+                    <li>a) Un plan numérico que expresa resultados esperados.</li>
+                    <li>b) Una instrucción imperativa sobre lo que se debe o no se debe hacer.</li>
+                    <li>c) Una directriz general que orienta la toma de decisiones.</li>
+                    <li>d) Un conjunto de pasos sucesivos para responder a un problema.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Una directriz general que orienta la toma de decisiones.</p>
+                        <p><strong>Explicación:</strong> Las políticas establecen límites o marcos de referencia dentro de los cuales se deben tomar las decisiones. Por ejemplo, una política de "promoción interna" guía las decisiones de contratación, pero no dicta exactamente a quién contratar.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>12. La etapa del proceso de planificación estratégica donde se revisa el desempeño de los departamentos y se resuelven problemas nuevos se llama:</p>
+                <ul class="options">
+                    <li>a) Crear la estrategia.</li>
+                    <li>b) Alinear la organización.</li>
+                    <li>c) Controlar y aprender de la operación.</li>
+                    <li>d) Probar y adaptar la estrategia.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Controlar y aprender de la operación.</p>
+                        <p><strong>Explicación:</strong> Esta es la fase de control por excelencia, donde la gestión se enfoca en las operaciones diarias, se revisan los resultados operativos y se toman acciones correctivas para asegurar que todo funcione como se planeó.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>13. En un análisis FODA, una nueva ley gubernamental que favorece a tu industria es una:</p>
+                <ul class="options">
+                    <li>a) Fortaleza.</li>
+                    <li>b) Oportunidad.</li>
+                    <li>c) Debilidad.</li>
+                    <li>d) Amenaza.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Oportunidad.</p>
+                        <p><strong>Explicación:</strong> Es un factor positivo (favorece a la industria) y externo (proviene del gobierno, no de la empresa). Por lo tanto, es una oportunidad que la empresa puede aprovechar.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>14. ¿Qué elemento define la "razón de ser" de una organización?</p>
+                <ul class="options">
+                    <li>a) La estrategia.</li>
+                    <li>b) El presupuesto.</li>
+                    <li>c) La misión.</li>
+                    <li>d) El objetivo de ventas.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La misión.</p>
+                        <p><strong>Explicación:</strong> La misión es la declaración que define el propósito fundamental de la organización, a qué se dedica, a quién sirve y qué la hace diferente. Es la base sobre la cual se construyen todos los demás elementos de la planificación.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>15. La estrategia de "redespliegue" para la supervivencia consiste en:</p>
+                <ul class="options">
+                    <li>a) Reforzar las debilidades actuales de la empresa.</li>
+                    <li>b) Escapar de factores que amenazan a la empresa desarrollándose en un nuevo sector.</li>
+                    <li>c) Ejercer presión política para obtener privilegios.</li>
+                    <li>d) Comprar a la competencia para eliminarla.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Escapar de factores que amenazan a la empresa desarrollándose en un nuevo sector.</p>
+                        <p><strong>Explicación:</strong> El redespliegue implica mover los recursos de la empresa desde un mercado o sector amenazado (ej. por competidores más fuertes, tecnología obsoleta) hacia uno nuevo con mejores perspectivas, para asegurar la supervivencia.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>16. La principal crítica a la planificación es que puede producir:</p>
+                <ul class="options">
+                    <li>a) Demasiada flexibilidad.</li>
+                    <li>b) Rigidez y falta de adaptación.</li>
+                    <li>c) Exceso de creatividad.</li>
+                    <li>d) Poca atención a los detalles.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Rigidez y falta de adaptación.</p>
+                        <p><strong>Explicación:</strong> Si los planes se convierten en un corsé demasiado estricto, la organización puede volverse incapaz de reaccionar a cambios inesperados en el entorno, siguiendo un plan que ya no es válido.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>17. La perspectiva de "Aprendizaje y Crecimiento" del Balanced Scorecard se enfoca en:</p>
+                <ul class="options">
+                    <li>a) Los resultados financieros a corto plazo.</li>
+                    <li>b) La calidad de los procesos de producción.</li>
+                    <li>c) La satisfacción y retención de clientes.</li>
+                    <li>d) Los activos intangibles como el capital humano, la cultura y la tecnología.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: d)</span> Los activos intangibles como el capital humano, la cultura y la tecnología.</p>
+                        <p><strong>Explicación:</strong> Esta perspectiva es la base del modelo. Se centra en las capacidades internas que la organización necesita para mejorar sus procesos, satisfacer a sus clientes y, finalmente, lograr sus objetivos financieros. Es la base del crecimiento a largo plazo.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>18. Un presupuesto es, en esencia:</p>
+                <ul class="options">
+                    <li>a) Una expresión cualitativa de la misión.</li>
+                    <li>b) Una herramienta de marketing.</li>
+                    <li>c) La expresión cuantitativa (generalmente monetaria) de un plan de acción.</li>
+                    <li>d) Un conjunto de reglas inflexibles.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La expresión cuantitativa (generalmente monetaria) de un plan de acción.</p>
+                        <p><strong>Explicación:</strong> El presupuesto traduce los planes y estrategias en números. Sirve tanto como una herramienta de planificación (asignando recursos) como de control (comparando lo real con lo presupuestado).</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>19. ¿Cuál de las siguientes es una característica de un objetivo bien definido (SMART)?</p>
+                <ul class="options">
+                    <li>a) Debe ser general y abstracto.</li>
+                    <li>b) No debe tener un plazo de tiempo.</li>
+                    <li>c) Debe ser fácilmente alcanzable sin esfuerzo.</li>
+                    <li>d) Debe ser mensurable (cuantificable).</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: d)</span> Debe ser mensurable (cuantificable).</p>
+                        <p><strong>Explicación:</strong> La 'M' en SMART significa Mensurable. Si un objetivo no se puede medir, es imposible saber si se ha alcanzado o no, lo que lo hace ineficaz como herramienta de gestión.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>20. La etapa final del proceso de planificación estratégica, "Probar y adaptar la estrategia", responde a la pregunta clave:</p>
+                <ul class="options">
+                    <li>a) ¿Cuánto vamos a gastar?</li>
+                    <li>b) ¿Quién es el responsable de esta tarea?</li>
+                    <li>c) ¿Tenemos la estrategia correcta?</li>
+                    <li>d) ¿Cuál es nuestra misión?</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> ¿Tenemos la estrategia correcta?</p>
+                        <p><strong>Explicación:</strong> Después de ejecutar y controlar, esta etapa consiste en un bucle de retroalimentación estratégica. Se evalúa si las suposiciones iniciales sobre el mercado y la competencia siguen siendo válidas y si la estrategia está funcionando como se esperaba, permitiendo adaptarla si es necesario.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>21. La diversificación de productos es una estrategia que impacta directamente sobre el factor de supervivencia de:</p>
+                <ul class="options">
+                    <li>a) Producto.</li>
+                    <li>b) Capital.</li>
+                    <li>c) Personal.</li>
+                    <li>d) Competencia.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Producto.</p>
+                        <p><strong>Explicación:</strong> Una empresa que depende de un solo producto está en riesgo si el ciclo de vida de ese producto termina. La diversificación (tener múltiples productos) mitiga este riesgo, asegurando que la empresa pueda sobrevivir aunque uno de sus productos falle.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>22. El análisis del entorno interno de una empresa se realiza en la herramienta FODA a través de:</p>
+                <ul class="options">
+                    <li>a) Oportunidades y Amenazas.</li>
+                    <li>b) Fortalezas y Debilidades.</li>
+                    <li>c) Fortalezas y Oportunidades.</li>
+                    <li>d) Debilidades y Amenazas.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Fortalezas y Debilidades.</p>
+                        <p><strong>Explicación:</strong> Las Fortalezas y Debilidades son factores internos, es decir, son características propias de la organización sobre las que tiene cierto grado de control. Las Oportunidades y Amenazas son externas.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>23. ¿Qué es un presupuesto estático?</p>
+                <ul class="options">
+                    <li>a) Un presupuesto que se ajusta automáticamente al nivel de actividad real.</li>
+                    <li>b) Un presupuesto creado para un único nivel de actividad que no se modifica.</li>
+                    <li>c) Un presupuesto que no utiliza cifras monetarias.</li>
+                    <li>d) Un presupuesto que se prepara para varios años.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Un presupuesto creado para un único nivel de actividad que no se modifica.</p>
+                        <p><strong>Explicación:</strong> El presupuesto estático se basa en un nivel de ventas y producción planificado al inicio del período. Las comparaciones con los resultados reales se hacen contra este plan original, sin ajustar las cifras a la actividad real que se haya producido.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>24. La rentabilidad financiera (ROE) mide:</p>
+                <ul class="options">
+                    <li>a) La utilidad generada por cada unidad vendida.</li>
+                    <li>b) El rendimiento obtenido sobre los activos totales de la empresa.</li>
+                    <li>c) El rendimiento obtenido sobre el capital aportado por los accionistas.</li>
+                    <li>d) La capacidad de la empresa para pagar sus deudas a corto plazo.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> El rendimiento obtenido sobre el capital aportado por los accionistas.</p>
+                        <p><strong>Explicación:</strong> El ROE (Return On Equity) es un indicador clave para los inversores, ya que les dice cuánta utilidad está generando la empresa por cada euro que ellos han invertido en forma de patrimonio.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>25. La acción de "refuerzo" como estrategia de supervivencia se aplica cuando:</p>
+                <ul class="options">
+                    <li>a) La empresa quiere entrar en un nuevo mercado.</li>
+                    <li>b) La empresa presenta una debilidad específica en uno de los factores de supervivencia.</li>
+                    <li>c) La empresa es líder indiscutible en su sector.</li>
+                    <li>d) La empresa quiere presionar al gobierno para obtener ventajas.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La empresa presenta una debilidad específica en uno de los factores de supervivencia.</p>
+                        <p><strong>Explicación:</strong> La acción de refuerzo es una medida correctiva. Se realiza un diagnóstico para identificar una debilidad (ej. producto obsoleto, falta de capital) y se implementa una estrategia específica para remediar esa debilidad y fortalecer la posición de la empresa.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>26. ¿Cuál de las cuatro perspectivas del Balanced Scorecard es considerada la base para el éxito de las otras tres?</p>
+                <ul class="options">
+                    <li>a) Financiera.</li>
+                    <li>b) Del Cliente.</li>
+                    <li>c) De Procesos Internos.</li>
+                    <li>d) De Aprendizaje y Crecimiento.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: d)</span> De Aprendizaje y Crecimiento.</p>
+                        <p><strong>Explicación:</strong> Se considera la base porque las capacidades de los empleados, la tecnología y la cultura (Aprendizaje y Crecimiento) son las que permiten mejorar los procesos internos. Procesos excelentes llevan a clientes satisfechos, y clientes satisfechos llevan a mejores resultados financieros.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>27. Un "procedimiento" se diferencia de una "política" en que:</p>
+                <ul class="options">
+                    <li>a) El procedimiento es una guía general y la política son pasos específicos.</li>
+                    <li>b) El procedimiento es una serie de pasos específicos para realizar una tarea, mientras que la política es una guía general para la toma de decisiones.</li>
+                    <li>c) El procedimiento es para los gerentes y la política para los empleados.</li>
+                    <li>d) No hay diferencia real entre ambos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El procedimiento es una serie de pasos específicos para realizar una tarea, mientras que la política es una guía general para la toma de decisiones.</p>
+                        <p><strong>Explicación:</strong> Ejemplo: La política es "atender todas las quejas de clientes". El procedimiento es "Paso 1: Registrar la queja en el sistema CRM. Paso 2: Asignar un número de ticket. Paso 3: Responder al cliente en menos de 24 horas...".</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>28. El crecimiento "extrínseco" de una empresa se logra mediante:</p>
+                <ul class="options">
+                    <li>a) El aumento de las ventas de los productos actuales.</li>
+                    <li>b) La mejora de la eficiencia de los procesos internos.</li>
+                    <li>c) El incremento de deudas o la emisión de nuevas acciones.</li>
+                    <li>d) La motivación de los empleados.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> El incremento de deudas o la emisión de nuevas acciones.</p>
+                        <p><strong>Explicación:</strong> El crecimiento extrínseco se refiere al financiamiento que proviene de fuera de la operación normal de la empresa. Endeudarse (pasivos) o buscar nuevos socios (patrimonio) son formas de obtener capital externo para financiar el desarrollo.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>29. ¿Para qué sirve principalmente el Análisis de Brechas (Gap Analysis)?</p>
+                <ul class="options">
+                    <li>a) Para analizar las fortalezas y debilidades de la competencia.</li>
+                    <li>b) Para comparar el estado actual de la organización con el estado futuro deseado y establecer cómo cerrar la diferencia.</li>
+                    <li>c) Para definir la misión y visión de la empresa desde cero.</li>
+                    <li>d) Para evaluar el desempeño financiero histórico de la empresa.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Para comparar el estado actual de la organización con el estado futuro deseado y establecer cómo cerrar la diferencia.</p>
+                        <p><strong>Explicación:</strong> Su nombre lo indica: analiza la "brecha" (gap) entre dónde está la empresa y dónde quiere estar. El resultado del análisis es un plan de acción para cerrar esa brecha y alcanzar el estado futuro.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>30. La planificación estratégica es una actividad principalmente de:</p>
+                <ul class="options">
+                    <li>a) Corto plazo y enfocada en tareas rutinarias.</li>
+                    <li>b) Largo plazo y enfocada en la dirección general de la organización.</li>
+                    <li>c) Exclusiva del departamento de finanzas.</li>
+                    <li>d) Reacción a los problemas del día a día.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Largo plazo y enfocada en la dirección general de la organización.</p>
+                        <p><strong>Explicación:</strong> A diferencia de la planificación operativa, la estratégica se ocupa de las grandes preguntas: ¿en qué negocio deberíamos estar? ¿cuál es nuestra ventaja competitiva? ¿cómo deberíamos posicionarnos en el mercado en los próximos 5 a 10 años?</p>
+                    </div>
+                </details>
+            </li>
+        </ol>
+    </div>
+
+    <div class="navigation">
+        <a href="semana_2_estudio.html">&larr; Semana 2</a>
+        <a href="index.html">Página Principal</a>
+        <a href="semana_4_estudio.html">Semana 4 &rarr;</a>
+    </div>
+
+</body>
+</html>

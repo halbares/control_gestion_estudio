@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material de Estudio: Semana 2 - Control de Gestión</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+            border-bottom: 2px solid #2980b9;
+            padding-bottom: 10px;
+        }
+        h1 { font-size: 2.5em; }
+        h2 { font-size: 2em; }
+        h3 { font-size: 1.5em; border-bottom-style: dashed; border-bottom-width: 1px; }
+        h4 { font-size: 1.2em; border-bottom: none; }
+        .info-box {
+            background-color: #eaf5fb;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .info-box h3 {
+            margin-top: 0;
+            color: #2980b9;
+            border-bottom: none;
+        }
+        .quiz-section {
+            margin-top: 40px;
+        }
+        .question {
+            margin-bottom: 30px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .question p {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .options {
+            list-style-type: none;
+            padding: 0;
+        }
+        .options li {
+            padding: 8px 0;
+        }
+        details {
+            margin-top: 15px;
+            background-color: #f1f1f1;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #3498db;
+        }
+        .explanation {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #dff0d8;
+            border: 1px solid #d6e9c6;
+            border-radius: 4px;
+            color: #3c763d;
+        }
+        .explanation .correct-answer {
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            color: #2c3e50;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+            padding: 10px 0;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+        .navigation a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .navigation a:hover {
+            background-color: #eaf5fb;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navigation">
+        <a href="semana_1_estudio.html">&larr; Semana 1</a>
+        <a href="index.html">Página Principal</a>
+        <a href="semana_3_estudio.html">Semana 3 &rarr;</a>
+    </div>
+
+    <h1>Material de Estudio: Semana 2</h1>
+    <h2>Mecanismos de Control y su Relación con la Estrategia y Estructura</h2>
+
+    <p>En esta semana profundizamos en los distintos mecanismos que las organizaciones utilizan para ejercer el control de gestión. La elección y el diseño de estos mecanismos no son arbitrarios; dependen fundamentalmente de la <strong>estrategia</strong>, la <strong>estructura</strong> y la <strong>cultura</strong> de la empresa. Un sistema de control efectivo es aquel que se alinea coherentemente con estos tres pilares.</p>
+
+    <h3>1. Mecanismos de Control de Gestión</h3>
+    <p>Las organizaciones pueden emplear cuatro mecanismos principales para guiar el comportamiento de sus miembros:</p>
+    
+    <h4>a) Control Burocrático</h4>
+    <p>Se basa en la <strong>estandarización</strong>. La organización establece un amplio sistema de reglas, procedimientos, políticas y una jerarquía clara para dirigir el comportamiento. El objetivo es que las operaciones sean repetitivas y rutinarias, generando resultados predecibles.</p>
+    <ul>
+        <li><strong>Cuándo se usa:</strong> En entornos estables y cuando las tareas son programables. Es útil cuando es difícil medir los resultados directamente (control por resultado no aplicable).</li>
+        <li><strong>Formas de estandarización:</strong>
+            <ul>
+                <li><strong>De insumos:</strong> Se especifican las habilidades y conocimientos que deben tener los empleados (ej. reclutar solo azafatas bilingües).</li>
+                <li><strong>De procesos (conversión):</strong> Se programan las actividades de forma exacta (ej. una línea de ensamblaje).</li>
+                <li><strong>De productos:</strong> Se establecen estándares de calidad y características del producto final (ej. controles de calidad).</li>
+            </ul>
+        </li>
+        <li><strong>Problemas:</strong> Puede generar inflexibilidad, lentitud para adaptarse a cambios, falta de innovación y un incremento en los costos administrativos (papeleo).</li>
+    </ul>
+
+    <h4>b) Control por Resultado</h4>
+    <p>En lugar de controlar el proceso, se enfoca en el <strong>resultado final</strong>. Se fijan metas claras (divisionales, funcionales, individuales) y se mide el desempeño en función de su cumplimiento. Se suelen vincular recompensas (bonos, ascensos) al logro de estas metas.</p>
+    <ul>
+        <li><strong>Cuándo se usa:</strong> Cuando los resultados de una unidad o individuo son medibles y cuando estos tienen suficiente autonomía para influir en dichos resultados. Es común en entornos inciertos y competitivos donde la flexibilidad es clave.</li>
+        <li><strong>Problemas:</strong> Si las metas están mal definidas, pueden generar conflictos entre divisiones o comportamientos que benefician a una unidad pero perjudican a la organización (ej. sacrificar calidad para cumplir una meta de volumen). También existe el riesgo de manipulación de cifras.</li>
+    </ul>
+
+    <div class="info-box">
+        <h3>Control por Resultado vs. Burocrático</h3>
+        <p>Piense en dos formas de gestionar a un vendedor. El <strong>control burocrático</strong> le diría: "Debes hacer 50 llamadas al día, visitar 10 clientes a la semana y seguir este guion de ventas". El <strong>control por resultado</strong> le diría: "Tu meta es vender 100.000 € este mes. Cómo lo logres, es tu decisión".</p>
+    </div>
+
+    <h4>c) Control Familiar y Ad-hoc</h4>
+    <ul>
+        <li><strong>Control Familiar:</strong> Se basa en la cultura, las normas y los valores compartidos, generalmente impulsados por un líder o fundador carismático. Es típico de empresas pequeñas, centralizadas y en entornos estables. El control se ejerce a través de la confianza y la lealtad al líder.</li>
+        <li><strong>Control Ad-hoc:</strong> Se utiliza cuando ni los procesos ni los resultados se pueden medir fácilmente (ej. en un equipo de I+D). El control se basa en la socialización, la confianza interpersonal y la identificación de los miembros con los objetivos del proyecto. Fomenta la supervisión directa y la colaboración.</li>
+    </ul>
+
+    <h3>2. Relación entre Estrategia y Sistema de Control</h3>
+    <p>El sistema de control debe ser un "traje a medida" para la estrategia de la empresa. Las dos estrategias genéricas más conocidas son Liderazgo en Costos y Diferenciación, y cada una requiere un tipo de control distinto.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Característica</th>
+                <th>Estrategia de Liderazgo en Costos</th>
+                <th>Estrategia de Diferenciación</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Objetivo Principal</strong></td>
+                <td>Brindar el precio más bajo. Eficiencia máxima.</td>
+                <td>Ofrecer un producto/servicio único y valorado. Innovación, calidad, servicio.</td>
+            </tr>
+            <tr>
+                <td><strong>Sistema de Control</strong></td>
+                <td>Formal, rutinario, rígido (<strong>Burocrático</strong>). Énfasis en el control de costos.</td>
+                <td>Flexible, informal (<strong>por Resultado / Ad-hoc</strong>). Énfasis en el logro de objetivos (eficacia), creatividad y motivación.</td>
+            </tr>
+            <tr>
+                <td><strong>Indicadores de Gestión</strong></td>
+                <td>Cuantitativos, financieros, de producción (ej. costo por unidad, eficiencia de la planta).</td>
+                <td>Cualitativos y externos (ej. satisfacción del cliente, cuota de mercado, número de nuevos productos).</td>
+            </tr>
+            <tr>
+                <td><strong>Proceso de Planeación</strong></td>
+                <td>Corto plazo, fijación de estándares, formal y rutinario.</td>
+                <td>Largo plazo, previsión de tendencias, flexible y creativo.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>3. Relación entre Estructura y Sistema de Control</h3>
+    <p>La estructura organizacional (cómo se divide, agrupa y coordina el trabajo) también condiciona el sistema de control, principalmente a través de la formalización y la centralización.</p>
+
+    <h4>a) Nivel de Formalización</h4>
+    <p>La formalización es el grado en que las tareas están estandarizadas. Una alta formalización implica muchas reglas y procedimientos (burocracia), mientras que una baja formalización implica más libertad y adaptabilidad.</p>
+    <ul>
+        <li><strong>Estructura muy formalizada:</strong> Requiere y facilita el <strong>Control Burocrático</strong>.</li>
+        <li><strong>Estructura poco formalizada:</strong> Requiere <strong>Control por Resultados</strong> o <strong>Ad-hoc</strong>, ya que no se puede controlar el proceso, solo el resultado o el comportamiento general.</li>
+    </ul>
+
+    <h4>b) Nivel de Centralización</h4>
+    <p>La centralización se refiere a dónde reside la autoridad para tomar decisiones. En una estructura centralizada, las decisiones se toman en la cúpula directiva. En una descentralizada, se delegan a niveles inferiores.</p>
+    <ul>
+        <li><strong>Estructura Centralizada:</strong> Facilita el control informal o con normas rígidas. El poder está concentrado.</li>
+        <li><strong>Estructura Descentralizada:</strong> Requiere mecanismos de control más formales y orientados a resultados (<strong>Control por Resultados</strong>), ya que es necesario evaluar el desempeño de los responsables a quienes se les ha delegado autoridad.</li>
+    </ul>
+
+    <div class="info-box">
+        <h3>Perspectivas Teóricas del Control</h3>
+        <p>Para entender el control, existen varias lentes teóricas:</p>
+        <ul>
+            <li><strong>Perspectiva Racional:</strong> El control es un problema de diseño de sistemas formales. Aquí encajan la <strong>Teoría de la Agencia</strong> (contratos para alinear intereses) y la <strong>Teoría de la Contingencia</strong> (no hay un sistema "mejor", todo depende del contexto).</li>
+            <li><strong>Perspectiva Psicosocial:</strong> El control es un problema humano. Se enfoca en la motivación, la participación y el liderazgo para lograr el autocontrol (<strong>Teoría de las Relaciones Humanas</strong>).</li>
+            <li><strong>Perspectiva Cultural:</strong> El control se logra a través de una cultura organizacional fuerte, donde los valores y normas compartidos guían el comportamiento sin necesidad de supervisión constante.</li>
+        </ul>
+    </div>
+
+    <div class="quiz-section">
+        <h2>Prueba de Autoevaluación</h2>
+        <p>Comprueba tus conocimientos sobre los conceptos de la Semana 2.</p>
+
+        <ol>
+            <li class="question">
+                <p>1. Una fábrica de automóviles con una línea de montaje donde cada operario realiza una tarea específica y repetitiva es un claro ejemplo de:</p>
+                <ul class="options">
+                    <li>a) Control por Resultado.</li>
+                    <li>b) Control Ad-hoc.</li>
+                    <li>c) Control Burocrático.</li>
+                    <li>d) Control Familiar.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Control Burocrático.</p>
+                        <p><strong>Explicación:</strong> Se basa en la estandarización de los procesos de conversión. Las tareas están predefinidas y son rutinarias para asegurar un resultado uniforme y predecible, lo cual es la esencia del control burocrático.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>2. ¿Qué tipo de sistema de control es más adecuado para una empresa cuya estrategia es la "Diferenciación" a través de la innovación constante?</p>
+                <ul class="options">
+                    <li>a) Un sistema rígido, formal y centrado en minimizar costos.</li>
+                    <li>b) Un sistema flexible, que promueva la creatividad y se enfoque en resultados de mercado.</li>
+                    <li>c) Un sistema basado exclusivamente en la jerarquía y la obediencia.</li>
+                    <li>d) Un sistema que estandariza todos los insumos y procesos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Un sistema flexible, que promueva la creatividad y se enfoque en resultados de mercado.</p>
+                        <p><strong>Explicación:</strong> La estrategia de diferenciación requiere innovación y adaptabilidad. Un control burocrático y rígido ahogaría la creatividad. Se necesita un control por resultados o ad-hoc que dé libertad a los equipos y los mida por su éxito en el mercado (eficacia).</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>3. La Teoría de la Contingencia, dentro de la perspectiva racional, postula que:</p>
+                <ul class="options">
+                    <li>a) Todos las empresas deben usar el mismo sistema de control.</li>
+                    <li>b) El diseño del sistema de control depende de factores como el entorno, la tecnología y el tamaño de la empresa.</li>
+                    <li>c) El control se logra principalmente a través de la cultura organizacional.</li>
+                    <li>d) Los intereses del agente y el principal siempre están alineados.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El diseño del sistema de control depende de factores como el entorno, la tecnología y el tamaño de la empresa.</p>
+                        <p><strong>Explicación:</strong> La idea central de la teoría de la contingencia es que "depende". No existe una única forma correcta de organizar o controlar; la mejor forma es contingente (depende) de las circunstancias específicas de la organización.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>4. Un problema típico del Control por Resultado es que:</p>
+                <ul class="options">
+                    <li>a) Es demasiado lento y burocrático.</li>
+                    <li>b) Puede llevar a la manipulación de cifras o a decisiones de corto plazo que perjudican a la empresa a largo plazo.</li>
+                    <li>c) No funciona en empresas descentralizadas.</li>
+                    <li>d) Impide la motivación de los empleados.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Puede llevar a la manipulación de cifras o a decisiones de corto plazo que perjudican a la empresa a largo plazo.</p>
+                        <p><strong>Explicación:</strong> Cuando la presión por alcanzar una meta numérica es muy alta, los gerentes pueden tomar atajos, como reducir inversiones necesarias en I+D o mantenimiento, o directamente "maquillar" los informes para llegar al objetivo y cobrar el bono.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>5. Una estructura organizacional altamente descentralizada favorece la aplicación de:</p>
+                <ul class="options">
+                    <li>a) Control Burocrático, porque se necesita más papeleo.</li>
+                    <li>b) Control por Resultados, porque se necesita evaluar el desempeño de los gerentes con autonomía.</li>
+                    <li>c) Control Familiar, porque la descentralización debilita al fundador.</li>
+                    <li>d) Ningún tipo de control, ya que la descentralización implica caos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Control por Resultados, porque se necesita evaluar el desempeño de los gerentes con autonomía.</p>
+                        <p><strong>Explicación:</strong> Si se delega la autoridad (descentralización), la alta dirección necesita una forma de saber si esa autoridad se está usando bien. El control por resultados permite medir el rendimiento de esas unidades descentralizadas sin tener que supervisar sus decisiones diarias.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>6. La perspectiva psicosocial del control se enfoca en:</p>
+                <ul class="options">
+                    <li>a) Los contratos formales y los sistemas de información.</li>
+                    <li>b) La cultura, los valores y las normas compartidas.</li>
+                    <li>c) La motivación, la participación y el liderazgo para fomentar el autocontrol.</li>
+                    <li>d) La estandarización de procesos y la jerarquía.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La motivación, la participación y el liderazgo para fomentar el autocontrol.</p>
+                        <p><strong>Explicación:</strong> Esta perspectiva pone el foco en el factor humano. Considera que si las personas están motivadas y se sienten parte de las decisiones, alinearán su comportamiento con los objetivos de la empresa de forma voluntaria (autocontrol).</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>7. Una empresa que compite con una estrategia de Liderazgo en Costos probablemente tendrá indicadores de gestión como:</p>
+                <ul class="options">
+                    <li>a) Nivel de satisfacción del cliente y percepción de la marca.</li>
+                    <li>b) Número de nuevos productos lanzados y patentes registradas.</li>
+                    <li>c) Costo por unidad, porcentaje de utilización de la capacidad de la planta y eficiencia laboral.</li>
+                    <li>d) Moral de los empleados y clima organizacional.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Costo por unidad, porcentaje de utilización de la capacidad de la planta y eficiencia laboral.</p>
+                        <p><strong>Explicación:</strong> La estrategia de liderazgo en costos se centra en la eficiencia. Por lo tanto, sus indicadores clave (KPIs) deben medir qué tan eficientemente se están utilizando los recursos para producir al menor costo posible.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>8. El control ejercido en una startup tecnológica pequeña, con un fundador muy influyente y un equipo muy unido, es probablemente un:</p>
+                <ul class="options">
+                    <li>a) Control Burocrático.</li>
+                    <li>b) Control Familiar o Ad-hoc.</li>
+                    <li>c) Control por Resultados estricto.</li>
+                    <li>d) Control basado en la contabilidad financiera.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Control Familiar o Ad-hoc.</p>
+                        <p><strong>Explicación:</strong> En una empresa pequeña, nueva y con un fundador fuerte, el control se basa en la visión de ese fundador (Familiar) y en la colaboración y confianza dentro del equipo para lograr objetivos en un entorno cambiante (Ad-hoc). Las reglas formales son escasas.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>9. La "Teoría de la Agencia" busca resolver el problema de:</p>
+                <ul class="options">
+                    <li>a) La falta de cultura en la organización.</li>
+                    <li>b) La divergencia de objetivos entre los propietarios (principal) y los gerentes (agente).</li>
+                    <li>c) La excesiva rigidez de las normas burocráticas.</li>
+                    <li>d) La incapacidad de medir los resultados de una división.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La divergencia de objetivos entre los propietarios (principal) y los gerentes (agente).</p>
+                        <p><strong>Explicación:</strong> Esta teoría parte de que los gerentes (agentes) pueden tener intereses propios que no coinciden con los de los dueños (principal). El control, a través de contratos de incentivos y supervisión, busca alinear esos intereses.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>10. ¿Cuál de las siguientes afirmaciones es VERDADERA respecto a la relación entre control y estructura?</p>
+                <ul class="options">
+                    <li>a) Una estructura funcional simple siempre requiere control por resultados.</li>
+                    <li>b) Una estructura divisional (descentralizada) se gestiona mejor con un control burocrático centralizado.</li>
+                    <li>c) El tipo de estructura (funcional, divisional, matricial) influye en el diseño del sistema de control.</li>
+                    <li>d) La estructura organizacional y el sistema de control son completamente independientes.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> El tipo de estructura (funcional, divisional, matricial) influye en el diseño del sistema de control.</p>
+                        <p><strong>Explicación:</strong> La forma en que se agrupan las actividades y se distribuye la autoridad (la estructura) determina qué se puede medir y cómo se puede controlar. Por ejemplo, una estructura divisional facilita el control por resultados para cada división.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>11. La estandarización de insumos, como requerir un título universitario específico para un puesto, es una forma de:</p>
+                <ul class="options">
+                    <li>a) Control por Resultado.</li>
+                    <li>b) Control Burocrático.</li>
+                    <li>c) Control Ad-hoc.</li>
+                    <li>d) Control Cultural.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Control Burocrático.</p>
+                        <p><strong>Explicación:</strong> Es una forma de control burocrático porque se está estandarizando un recurso (el empleado) antes de que comience el proceso, asumiendo que personas con la misma formación se comportarán de manera similar y predecible.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>12. La principal ventaja de compartir valores fuertes en una organización (cultura fuerte) es que:</p>
+                <ul class="options">
+                    <li>a) Facilita la coordinación y promueve el autocontrol.</li>
+                    <li>b) Permite eliminar todos los sistemas de control formales.</li>
+                    <li>c) Asegura que la empresa siempre elegirá la estrategia correcta.</li>
+                    <li>d) Reduce los costos de producción automáticamente.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Facilita la coordinación y promueve el autocontrol.</p>
+                        <p><strong>Explicación:</strong> Cuando todos comparten los mismos valores sobre lo que es importante, tienden a tomar decisiones coherentes con la estrategia de la empresa sin necesidad de una supervisión constante o reglas detalladas, actuando de forma coordinada.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>13. ¿En qué situación es más probable que se utilice un control Ad-hoc?</p>
+                <ul class="options">
+                    <li>a) En el departamento de contabilidad de un banco.</li>
+                    <li>b) En una cadena de montaje de electrodomésticos.</li>
+                    <li>c) En un equipo de investigación y desarrollo que trabaja en un proyecto de alta tecnología.</li>
+                    <li>d) En una franquicia de comida rápida con procedimientos muy estrictos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> En un equipo de investigación y desarrollo que trabaja en un proyecto de alta tecnología.</p>
+                        <p><strong>Explicación:</strong> El trabajo de I+D es incierto, no repetitivo y difícil de medir con resultados a corto plazo. El éxito depende de la colaboración, la creatividad y la confianza interpersonal, características clave del control Ad-hoc.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>14. La perspectiva del control que se enfoca en la creación de valores y normas compartidas es la:</p>
+                <ul class="options">
+                    <li>a) Racional.</li>
+                    <li>b) Psicosocial.</li>
+                    <li>c) Cultural.</li>
+                    <li>d) Financiera.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Cultural.</p>
+                        <p><strong>Explicación:</strong> Esta perspectiva considera que la cultura (el sistema de valores y normas) es en sí misma un poderoso mecanismo de control que guía el comportamiento de los empleados de manera informal pero efectiva.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>15. Un sistema de control de gestión que se enfoca en el análisis de desviaciones presupuestarias es característico de una estrategia de:</p>
+                <ul class="options">
+                    <li>a) Liderazgo en Costos.</li>
+                    <li>b) Diferenciación.</li>
+                    <li>c) Enfoque en un nicho.</li>
+                    <li>d) Innovación disruptiva.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Liderazgo en Costos.</p>
+                        <p><strong>Explicación:</strong> El análisis de desviaciones presupuestarias es una herramienta clásica para controlar los costos. Es fundamental para una empresa que compite en precio, ya que su rentabilidad depende de mantener los costos reales lo más cerca posible de los costos planificados.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>16. ¿Cuál es un riesgo de un control burocrático excesivo?</p>
+                <ul class="options">
+                    <li>a) Demasiada innovación por parte de los empleados.</li>
+                    <li>b) La organización se vuelve lenta, rígida y resistente al cambio.</li>
+                    <li>c) Los gerentes tienen demasiada libertad para tomar decisiones.</li>
+                    <li>d) Es imposible medir los costos de la empresa.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La organización se vuelve lenta, rígida y resistente al cambio.</p>
+                        <p><strong>Explicación:</strong> El exceso de reglas y procedimientos (burocratización) hace que cualquier cambio o adaptación requiera pasar por un largo proceso de aprobación, lo que vuelve a la empresa incapaz de responder rápidamente a las oportunidades o amenazas del mercado.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>17. El liderazgo estratégico influye en el sistema de control principalmente a través de:</p>
+                <ul class="options">
+                    <li>a) La definición de la cultura y los valores de la organización.</li>
+                    <li>b) La ejecución directa de las tareas operativas.</li>
+                    <li>c) La preparación de los estados financieros.</li>
+                    <li>d) La negociación con los sindicatos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> La definición de la cultura y los valores de la organización.</p>
+                        <p><strong>Explicación:</strong> Los líderes, especialmente los fundadores, transmiten sus valores y creencias, que se convierten en la base de la cultura de la empresa. Esta cultura, a su vez, actúa como un sistema de control informal que guía el comportamiento de todos.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>18. En una organización con una estructura muy formalizada y centralizada, ¿qué tipo de control predominará?</p>
+                <ul class="options">
+                    <li>a) Control Ad-hoc.</li>
+                    <li>b) Control por Resultados.</li>
+                    <li>c) Control Burocrático.</li>
+                    <li>d) Autocontrol.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Control Burocrático.</p>
+                        <p><strong>Explicación:</strong> La alta formalización (muchas reglas) y la centralización (poder en la cúpula) son las características definitorias de una burocracia. El control se ejerce a través de la jerarquía y el cumplimiento de los procedimientos establecidos.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>19. ¿Qué busca compatibilizar la perspectiva psicosocial del control?</p>
+                <ul class="options">
+                    <li>a) Los costos y los ingresos.</li>
+                    <li>b) Los objetivos individuales con los organizacionales.</li>
+                    <li>c) La estrategia y la estructura.</li>
+                    <li>d) La contabilidad financiera y la de gestión.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Los objetivos individuales con los organizacionales.</p>
+                        <p><strong>Explicación:</strong> Esta perspectiva se centra en la idea de que si se logra que los empleados vean que pueden alcanzar sus propias metas (reconocimiento, desarrollo) al mismo tiempo que ayudan a la empresa a alcanzar las suyas, se logrará una mayor motivación y autocontrol.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>20. El diseño de un sistema de incentivos basado en el rendimiento de una división es una herramienta de:</p>
+                <ul class="options">
+                    <li>a) Control Burocrático.</li>
+                    <li>b) Control por Resultado.</li>
+                    <li>c) Control de Tareas.</li>
+                    <li>d) Control Cultural.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Control por Resultado.</p>
+                        <p><strong>Explicación:</strong> Los incentivos (bonos, premios) son el mecanismo por excelencia para reforzar el control por resultados. Se utilizan para motivar a los responsables a alcanzar las metas de rendimiento que se les han fijado.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>21. La idea de que "no existe un único mejor sistema de control" es la premisa central de la:</p>
+                <ul class="options">
+                    <li>a) Teoría de la Agencia.</li>
+                    <li>b) Teoría de las Relaciones Humanas.</li>
+                    <li>c) Teoría de la Contingencia.</li>
+                    <li>d) Perspectiva Cultural.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Teoría de la Contingencia.</p>
+                        <p><strong>Explicación:</strong> La Teoría de la Contingencia argumenta que la efectividad de un sistema de control depende de su ajuste con el contexto (entorno, tamaño, tecnología). Lo que funciona para una empresa puede no funcionar para otra.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>22. ¿Cuál de los siguientes es un ejemplo de estandarización de producto?</p>
+                <ul class="options">
+                    <li>a) Contratar solo ingenieros con un máster específico.</li>
+                    <li>b) Implementar un control de calidad que rechaza cualquier pieza con más de 1mm de desviación.</li>
+                    <li>c) Dar a los equipos de ventas total libertad para negociar precios.</li>
+                    <li>d) Fomentar una cultura de innovación y experimentación.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Implementar un control de calidad que rechaza cualquier pieza con más de 1mm de desviación.</p>
+                        <p><strong>Explicación:</strong> Esto es un control burocrático que se enfoca en asegurar que el resultado final (el producto) cumpla con unas especificaciones exactas y uniformes, garantizando su calidad y homogeneidad.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>23. Una empresa con una estructura divisional, donde cada división opera como un negocio casi independiente, tenderá a usar:</p>
+                <ul class="options">
+                    <li>a) Control Burocrático centralizado.</li>
+                    <li>b) Control por Resultados para cada división.</li>
+                    <li>c) Control Familiar.</li>
+                    <li>d) Exclusivamente Control Ad-hoc.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Control por Resultados para cada división.</p>
+                        <p><strong>Explicación:</strong> La estructura divisional se presta perfectamente al control por resultados. La sede corporativa puede tratar a cada división como un centro de beneficios o de inversión, evaluando su rendimiento con métricas financieras como el ROI o el beneficio.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>24. La socialización de los nuevos empleados para que interioricen los valores de la empresa es un mecanismo de:</p>
+                <ul class="options">
+                    <li>a) Control Cultural.</li>
+                    <li>b) Control por Resultado.</li>
+                    <li>c) Control Burocrático.</li>
+                    <li>d) Control de Tareas.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Control Cultural.</p>
+                        <p><strong>Explicación:</strong> La socialización es el proceso a través del cual se transmite la cultura. Al hacer que los nuevos miembros adopten las normas y valores del grupo, se asegura que su comportamiento futuro esté alineado con lo que la organización espera de ellos.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>25. ¿Qué tipo de control es menos eficaz en un entorno de mercado muy dinámico e incierto?</p>
+                <ul class="options">
+                    <li>a) Control por Resultado.</li>
+                    <li>b) Control Ad-hoc.</li>
+                    <li>c) Control Burocrático.</li>
+                    <li>d) Control Cultural.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Control Burocrático.</p>
+                        <p><strong>Explicación:</strong> El control burocrático se basa en reglas y procedimientos estables. En un entorno que cambia rápidamente, esas reglas se vuelven obsoletas enseguida, y la rigidez del sistema impide que la empresa se adapte con la agilidad necesaria.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>26. El proceso de definir metas divisionales, funcionales e individuales es el primer paso en el:</p>
+                <ul class="options">
+                    <li>a) Control por Resultado.</li>
+                    <li>b) Control Burocrático.</li>
+                    <li>c) Control Familiar.</li>
+                    <li>d) Control Ad-hoc.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Control por Resultado.</p>
+                        <p><strong>Explicación:</strong> La esencia del control por resultado es medir el desempeño contra un objetivo. Por lo tanto, el primer y más crucial paso es definir claramente cuáles son esos objetivos o metas en cada nivel de la organización.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>27. La relación entre el sistema de control y la estrategia debe ser de:</p>
+                <ul class="options">
+                    <li>a) Inexistencia, son independientes.</li>
+                    <li>b) Coherencia y alineación.</li>
+                    <li>c) Oposición, para generar tensión creativa.</li>
+                    <li>d) Subordinación, la estrategia siempre se adapta al sistema de control existente.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Coherencia y alineación.</p>
+                        <p><strong>Explicación:</strong> El sistema de control es la herramienta para implementar la estrategia. Deben estar perfectamente alineados. Un sistema de control que mida y recompense comportamientos contrarios a la estrategia está destinado al fracaso.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>28. ¿Qué problema intenta solucionar el control de gestión cuando se enfoca en la motivación?</p>
+                <ul class="options">
+                    <li>a) Que los empleados no sepan qué hacer.</li>
+                    <li>b) Que los empleados, sabiendo qué hacer, no quieran hacerlo.</li>
+                    <li>c) Que los sistemas informáticos sean obsoletos.</li>
+                    <li>d) Que la competencia sea muy fuerte.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Que los empleados, sabiendo qué hacer, no quieran hacerlo.</p>
+                        <p><strong>Explicación:</strong> El control de gestión no solo dirige, sino que también motiva. Asume que los objetivos personales pueden no coincidir con los de la empresa y, por tanto, debe crear un entorno (con incentivos, cultura, etc.) que anime a los empleados a actuar en el mejor interés de la organización.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>29. La elección entre un sistema de control formal (burocrático) o uno informal (cultural) depende en gran medida de:</p>
+                <ul class="options">
+                    <li>a) El número de productos que vende la empresa.</li>
+                    <li>b) La capacidad de medir el trabajo y los resultados, y la naturaleza del entorno.</li>
+                    <li>c) El software de contabilidad que se utilice.</li>
+                    <li>d) La ubicación geográfica de la sede central.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La capacidad de medir el trabajo y los resultados, y la naturaleza del entorno.</p>
+                        <p><strong>Explicación:</strong> Si las tareas son repetitivas y medibles en un entorno estable, el control formal/burocrático es eficiente. Si las tareas son creativas, no medibles y el entorno es incierto, se debe recurrir a controles más informales como el cultural o el ad-hoc.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>30. ¿Cuál es el objetivo final de alinear la estructura, la estrategia y el sistema de control?</p>
+                <ul class="options">
+                    <li>a) Minimizar el número de empleados.</li>
+                    <li>b) Asegurar la coherencia para que el comportamiento de los empleados impulse el logro de los objetivos globales.</li>
+                    <li>c) Crear el informe anual para los accionistas.</li>
+                    <li>d) Complicar la gestión para justificar el sueldo de los directivos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Asegurar la coherencia para que el comportamiento de los empleados impulse el logro de los objetivos globales.</p>
+                        <p><strong>Explicación:</strong> El fin último de todo el sistema de gestión es lograr la "congruencia de metas". Se busca que la estructura, la estrategia y el control trabajen juntos para que las acciones diarias de cada persona, en cada nivel, sumen y contribuyan a la misión y visión de la empresa.</p>
+                    </div>
+                </details>
+            </li>
+        </ol>
+    </div>
+
+    <div class="navigation">
+        <a href="semana_1_estudio.html">&larr; Semana 1</a>
+        <a href="index.html">Página Principal</a>
+        <a href="semana_3_estudio.html">Semana 3 &rarr;</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material de Estudio: Semana 1 - Control de Gestión (Versión Mejorada)</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h1 { font-size: 2.5em; }
+        h2 { font-size: 2em; }
+        h3 { font-size: 1.5em; border-bottom-style: dashed; border-bottom-width: 1px; }
+        h4 { font-size: 1.2em; border-bottom: none; color: #2980b9;}
+        .info-box {
+            background-color: #eaf5fb;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .info-box h3 {
+            margin-top: 0;
+            color: #2980b9;
+            border-bottom: none;
+        }
+        .quiz-section {
+            margin-top: 40px;
+        }
+        .question {
+            margin-bottom: 30px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .question p {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .options {
+            list-style-type: none;
+            padding: 0;
+        }
+        .options li {
+            padding: 8px 0;
+        }
+        details {
+            margin-top: 15px;
+            background-color: #f1f1f1;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #3498db;
+        }
+        .explanation {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #dff0d8;
+            border: 1px solid #d6e9c6;
+            border-radius: 4px;
+            color: #3c763d;
+        }
+        .explanation .correct-answer {
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            color: #2c3e50;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+            padding: 10px 0;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+        .navigation a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .navigation a:hover {
+            background-color: #eaf5fb;
+            text-decoration: none;
+        }
+        .nav-placeholder {
+            width: 120px; /* Adjust to balance the link width */
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navigation">
+        <span class="nav-placeholder"></span>
+        <a href="index.html">Página Principal</a>
+        <a href="semana_2_estudio.html">Semana 2 &rarr;</a>
+    </div>
+
+    <h1>Material de Estudio: Semana 1 (Versión Mejorada)</h1>
+    <h2>Fundamentos del Control de Gestión</h2>
+
+    <p>El Control de Gestión es un proceso integral y dinámico que va mucho más allá de la simple supervisión. Su finalidad es <strong>influir proactivamente</strong> en el comportamiento de los miembros de la organización para asegurar que las estrategias definidas se implementen de manera eficaz y eficiente, logrando así los objetivos globales de la empresa.</p>
+    <p>No se trata de un control reactivo que solo corrige errores, sino de un sistema que guía las decisiones y acciones de todos los niveles de la organización.</p>
+
+    <div class="info-box">
+        <h3>Definición Clave de Robert N. Anthony</h3>
+        <p>El control de gestión es <strong>"el proceso mediante el cual los directivos influyen en otros miembros de la organización para poner en práctica las estrategias de la organización"</strong>. Esta definición es fundamental porque pone el énfasis en tres aspectos clave:</p>
+        <ul>
+            <li><strong>Proceso:</strong> No es un acto único, sino un ciclo continuo de planificación, medición y corrección.</li>
+            <li><strong>Influencia:</strong> Destaca el componente humano y psicológico. No se trata de dar órdenes, sino de motivar y alinear.</li>
+            <li><strong>Implementación de estrategias:</strong> Es el puente entre la alta dirección que formula la estrategia y el resto de la organización que la ejecuta.</li>
+        </ul>
+    </div>
+
+    <h3>Objetivos Detallados del Control de Gestión</h3>
+    <p>Los propósitos de un sistema de control de gestión se pueden desglosar en los siguientes objetivos interrelacionados:</p>
+    <ul>
+        <li><strong>Motivación y Congruencia de Metas:</strong> Es quizás el objetivo más importante. Busca alinear los objetivos personales de los empleados (ej. obtener un bono, un ascenso, reconocimiento) con los objetivos de la organización (ej. aumentar la rentabilidad, ganar cuota de mercado). Si el sistema está bien diseñado, cuando un empleado trabaja para su propio beneficio, simultáneamente está contribuyendo al éxito de la empresa.</li>
+        <li><strong>Coordinación:</strong> Las organizaciones modernas son complejas y están divididas en múltiples departamentos o divisiones. El control de gestión asegura que todas estas partes trabajen de forma cohesionada, como un engranaje, evitando que un departamento tome decisiones que perjudiquen a otro.</li>
+        <li><strong>Facilitar la Toma de Decisiones:</strong> Proporciona a los directivos información relevante, oportuna y de calidad para que puedan tomar decisiones acertadas. Esta información no es solo financiera, sino también operativa (calidad, tiempos de ciclo) y de mercado (satisfacción del cliente).</li>
+        <li><strong>Evaluación del Desempeño:</strong> Ofrece una base objetiva para medir y evaluar el rendimiento, no solo de los individuos, sino también de los equipos, los departamentos y las divisiones enteras (Centros de Responsabilidad).</li>
+    </ul>
+
+    <h3>El Universo del Control: Diferencias Clave</h3>
+    <p>Para entender qué es el Control de Gestión, es vital saber qué NO es. Se sitúa en un nivel intermedio entre la alta estrategia y las operaciones diarias.</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Tipo de Control</th>
+                <th>Foco Principal</th>
+                <th>Horizonte Temporal</th>
+                <th>Ejemplo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Control Estratégico</strong></td>
+                <td>¿Estamos haciendo lo correcto? ¿Es válida nuestra estrategia?</td>
+                <td>Largo Plazo (años)</td>
+                <td>Decidir si la empresa debe entrar en el mercado asiático o abandonar una línea de productos.</td>
+            </tr>
+            <tr>
+                <td><strong>Control de Gestión</strong></td>
+                <td>¿Estamos implementando bien la estrategia? ¿Estamos alcanzando los objetivos?</td>
+                <td>Medio Plazo (meses, trimestres, anual)</td>
+                <td>Analizar por qué las ventas de la división europea están un 10% por debajo del presupuesto.</td>
+            </tr>
+            <tr>
+                <td><strong>Control de Tareas (Operacional)</strong></td>
+                <td>¿Se está ejecutando esta tarea específica de forma correcta y eficiente?</td>
+                <td>Corto Plazo (diario, por hora)</td>
+                <td>Verificar que la temperatura de un horno industrial esté en el rango correcto o que una factura se emita sin errores.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="info-box">
+        <h3>Contabilidad de Gestión vs. Contabilidad Financiera</h3>
+        <p>La contabilidad de gestión es la principal fuente de información cuantitativa para el control de gestión, y es muy diferente de la contabilidad financiera.</p>
+        <ul>
+            <li><strong>Audiencia:</strong> La de gestión es para <strong>usuarios internos</strong> (directivos). La financiera es para <strong>usuarios externos</strong> (inversores, bancos, gobierno).</li>
+            <li><strong>Regulación:</strong> La de gestión es <strong>flexible</strong> y se adapta a las necesidades de la empresa. La financiera es <strong>rígida</strong> y debe seguir normas estrictas (NIIF/IFRS, PCGA).</li>
+            <li><strong>Orientación:</strong> La de gestión se orienta al <strong>futuro</strong> (presupuestos, proyecciones). La financiera se orienta al <strong>pasado</strong> (registra hechos ya ocurridos).</li>
+        </ul>
+    </div>
+
+    <h3>El Rol del Controller (Contralor)</h3>
+    <p>El Controller es el arquitecto y guardián del sistema de control de gestión. Es importante destacar que su rol es de <strong>staff (asesor)</strong>, no de línea. Esto significa que:</p>
+    <ul>
+        <li><strong>NO toma decisiones operativas:</strong> No le dice al gerente de producción cómo organizar la fábrica.</li>
+        <li><strong>SÍ proporciona herramientas:</strong> Diseña los informes, gestiona el proceso presupuestario y analiza las desviaciones.</li>
+        <li><strong>SÍ asesora a la dirección:</strong> Interpreta la información y ayuda a los gerentes de línea a entenderla para que ellos tomen mejores decisiones.</li>
+    </ul>
+
+    <div class="quiz-section">
+        <h2>Prueba de Autoevaluación</h2>
+        <p>Comprueba tus conocimientos sobre los conceptos de la Semana 1.</p>
+        <!-- El cuestionario de 30 preguntas se mantiene idéntico al original -->
+        <ol>
+            <li class="question">
+                <p>1. ¿Cuál es la definición de Control de Gestión según Robert N. Anthony?</p>
+                <ul class="options">
+                    <li>a) El proceso de asegurar que los recursos son obtenidos y usados efectiva y eficientemente.</li>
+                    <li>b) El proceso mediante el cual los directivos influyen en otros miembros para implementar estrategias.</li>
+                    <li>c) El proceso de registrar, clasificar y resumir transacciones financieras.</li>
+                    <li>d) El proceso de formular las estrategias de la organización a largo plazo.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El proceso mediante el cual los directivos influyen en otros miembros para implementar estrategias.</p>
+                        <p><strong>Explicación:</strong> La definición de Anthony se centra en la influencia sobre las personas para ejecutar la estrategia, destacando el componente humano y de implementación, no solo la eficiencia de los recursos o la formulación de la estrategia en sí.</p>
+                    </div>
+                </details>
+            </li>
+            
+            <li class="question">
+                <p>2. ¿Cuál de los siguientes NO es un objetivo principal del Control de Gestión?</p>
+                <ul class="options">
+                    <li>a) Motivar a los empleados.</li>
+                    <li>b) Preparar las declaraciones de impuestos anuales.</li>
+                    <li>c) Coordinar las actividades entre departamentos.</li>
+                    <li>d) Facilitar la toma de decisiones.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Preparar las declaraciones de impuestos anuales.</p>
+                        <p><strong>Explicación:</strong> La preparación de impuestos es una función típica de la contabilidad financiera y fiscal, que se enfoca en cumplir con regulaciones externas, no en la gestión interna para alcanzar objetivos estratégicos.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>3. El Control de Gestión se enfoca principalmente en:</p>
+                <ul class="options">
+                    <li>a) El pasado.</li>
+                    <li>b) El presente.</li>
+                    <li>c) El futuro.</li>
+                    <li>d) Tanto el pasado como el futuro, con énfasis en la acción futura.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: d)</span> Tanto el pasado como el futuro, con énfasis en la acción futura.</p>
+                        <p><strong>Explicación:</strong> El control de gestión utiliza datos históricos (pasado) para evaluar el rendimiento, pero su objetivo principal es influir en las decisiones y acciones futuras para alcanzar las metas de la organización.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>4. ¿Qué distingue principalmente al Control de Gestión de la Contabilidad Financiera?</p>
+                <ul class="options">
+                    <li>a) La contabilidad financiera es opcional.</li>
+                    <li>b) El control de gestión se enfoca en usuarios externos.</li>
+                    <li>c) El control de gestión es para uso interno y no está estrictamente regulado.</li>
+                    <li>d) La contabilidad financiera se enfoca en el futuro.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> El control de gestión es para uso interno y no está estrictamente regulado.</p>
+                        <p><strong>Explicación:</strong> A diferencia de la contabilidad financiera, que debe seguir normas estrictas (IFRS, PCGA) para informar a entes externos, el control de gestión adapta sus informes y sistemas a las necesidades internas de la dirección para la toma de decisiones.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>5. La tarea de decidir si la empresa debe entrar en un nuevo mercado es propia del:</p>
+                <ul class="options">
+                    <li>a) Control de Tareas.</li>
+                    <li>b) Control de Gestión.</li>
+                    <li>c) Control Estratégico.</li>
+                    <li>d) Control Financiero.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Control Estratégico.</p>
+                        <p><strong>Explicación:</strong> El control estratégico (o formulación estratégica) se ocupa de las grandes decisiones que definen el rumbo de la empresa, como la elección de mercados, productos o la estrategia competitiva general. El control de gestión se encargaría de implementar esa decisión una vez tomada.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>6. El rol del "Controller" en una organización es típicamente de:</p>
+                <ul class="options">
+                    <li>a) Línea (autoridad directa sobre las operaciones).</li>
+                    <li>b) Staff (asesoramiento y soporte a la dirección).</li>
+                    <li>c) Externo (auditor independiente).</li>
+                    <li>d) Ejecutivo (máximo responsable de la empresa).</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Staff (asesoramiento y soporte a la dirección).</p>
+                        <p><strong>Explicación:</strong> El controller no dirige las operaciones (eso es rol de los gerentes de línea), sino que diseña y gestiona el sistema de control, proporcionando información y análisis para que los gerentes de línea puedan tomar mejores decisiones.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>7. ¿Cuál de las siguientes herramientas es fundamental para el Control de Gestión?</p>
+                <ul class="options">
+                    <li>a) Las normas IFRS.</li>
+                    <li>b) La declaración de la renta.</li>
+                    <li>c) Los presupuestos.</li>
+                    <li>d) El organigrama legal de la empresa.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Los presupuestos.</p>
+                        <p><strong>Explicación:</strong> Los presupuestos son una herramienta clave del control de gestión, ya que traducen la estrategia a términos cuantitativos, asignan recursos, establecen objetivos y sirven como base para la evaluación del desempeño.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>8. El control que se asegura de que un operario de máquina esté usando el equipo correctamente se denomina:</p>
+                <ul class="options">
+                    <li>a) Control de Gestión.</li>
+                    <li>b) Control Estratégico.</li>
+                    <li>c) Control de Tareas u Operacional.</li>
+                    <li>d) Control de Calidad.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Control de Tareas u Operacional.</p>
+                        <p><strong>Explicación:</strong> Este es un ejemplo de control operacional, ya que se enfoca en la ejecución correcta, eficiente y segura de una tarea muy específica y bien definida, asegurando que se sigan los procedimientos establecidos.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>9. Un sistema de control de gestión eficaz debe ser congruente con:</p>
+                <ul class="options">
+                    <li>a) Las preferencias personales del director general.</li>
+                    <li>b) La estrategia de la organización.</li>
+                    <li>c) Las prácticas de la competencia.</li>
+                    <li>d) Las regulaciones del mercado de valores.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La estrategia de la organización.</p>
+                        <p><strong>Explicación:</strong> El propósito central del control de gestión es ayudar a implementar la estrategia. Por lo tanto, todo el sistema (indicadores, incentivos, etc.) debe estar alineado y diseñado para impulsar la consecución de los objetivos estratégicos.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>10. ¿Qué tipo de información es más característica del Control de Gestión?</p>
+                <ul class="options">
+                    <li>a) Información puramente financiera y monetaria.</li>
+                    <li>b) Información histórica y auditada.</li>
+                    <li>c) Información tanto financiera como no financiera (operativa, de calidad, etc.).</li>
+                    <li>d) Información para accionistas y acreedores.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Información tanto financiera como no financiera (operativa, de calidad, etc.).</p>
+                        <p><strong>Explicación:</strong> El control de gestión moderno va más allá de los números financieros. Utiliza una amplia gama de indicadores (KPIs) que pueden incluir la satisfacción del cliente, la calidad del producto, los tiempos de entrega o la moral de los empleados para tener una visión completa del rendimiento.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>11. La principal audiencia de los informes de Control de Gestión es:</p>
+                <ul class="options">
+                    <li>a) El gobierno y las autoridades fiscales.</li>
+                    <li>b) Los inversores y analistas de mercado.</li>
+                    <li>c) Los directivos y responsables internos de la organización.</li>
+                    <li>d) Los clientes y proveedores.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Los directivos y responsables internos de la organización.</p>
+                        <p><strong>Explicación:</strong> Los informes se diseñan a medida para ayudar a los gerentes internos a tomar decisiones, evaluar el rendimiento y controlar sus áreas de responsabilidad. Su propósito es la gestión, no la divulgación externa.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>12. El concepto de "influir" en la definición de control de gestión implica que este tiene un fuerte componente de:</p>
+                <ul class="options">
+                    <li>a) Psicología y comportamiento organizacional.</li>
+                    <li>b) Matemáticas y estadística avanzada.</li>
+                    <li>c) Derecho mercantil y societario.</li>
+                    <li>d) Ingeniería de procesos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Psicología y comportamiento organizacional.</p>
+                        <p><strong>Explicación:</strong> "Influir" significa motivar, guiar y alinear las acciones de las personas. Esto requiere comprender cómo los sistemas de medición, los incentivos y los objetivos afectan el comportamiento humano en el contexto de la organización.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>13. ¿Cuál de las siguientes afirmaciones sobre el Control de Gestión es FALSA?</p>
+                <ul class="options">
+                    <li>a) Es un proceso rítmico y continuo.</li>
+                    <li>b) Utiliza información de la contabilidad de gestión.</li>
+                    <li>c) Sus informes deben seguir un formato legal estricto.</li>
+                    <li>d) Ayuda a detectar desviaciones respecto a los planes.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Sus informes deben seguir un formato legal estricto.</p>
+                        <p><strong>Explicación:</strong> Esta es una característica de la contabilidad financiera. Los informes de control de gestión son flexibles y se adaptan a las necesidades de la empresa, no están sujetos a formatos legales obligatorios.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>14. La planificación de la tesorería para asegurar la liquidez diaria es un ejemplo de:</p>
+                <ul class="options">
+                    <li>a) Control Estratégico.</li>
+                    <li>b) Control de Gestión.</li>
+                    <li>c) Control Operacional.</li>
+                    <li>d) Contabilidad Financiera.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Control Operacional.</p>
+                        <p><strong>Explicación:</strong> Se trata de una tarea específica, rutinaria y de muy corto plazo, enfocada en la ejecución eficiente de una función (gestión de caja). El control de gestión se preocuparía más por la rentabilidad de las inversiones o la estructura de financiación a medio plazo.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>15. El proceso de comparar los resultados reales con los presupuestados se llama:</p>
+                <ul class="options">
+                    <li>a) Análisis de desviaciones.</li>
+                    <li>b) Formulación de estrategias.</li>
+                    <li>c) Auditoría externa.</li>
+                    <li>d) Contabilidad de costos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Análisis de desviaciones.</p>
+                        <p><strong>Explicación:</strong> Este análisis es una actividad central del control de gestión. Permite identificar dónde y por qué los resultados difieren del plan (presupuesto), lo que desencadena acciones correctivas o ajustes en el plan.</p>
+                    </div>
+                </details>
+            </li>
+            
+            <li class="question">
+                <p>16. ¿Qué busca principalmente el objetivo de "motivación" en el control de gestión?</p>
+                <ul class="options">
+                    <li>a) Que los empleados estén contentos y satisfechos.</li>
+                    <li>b) Alinear los objetivos personales de los empleados con los de la organización.</li>
+                    <li>c) Reducir la rotación de personal a toda costa.</li>
+                    <li>d) Asegurar que todos los empleados reciban el mismo salario.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Alinear los objetivos personales de los empleados con los de la organización.</p>
+                        <p><strong>Explicación:</strong> A esto se le llama "congruencia de metas". El sistema de control (especialmente los incentivos y la evaluación) debe diseñarse para que, al perseguir sus propios intereses (ej. un bono), los empleados contribuyan directamente a los objetivos de la empresa.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>17. La contabilidad de gestión o de costos es una herramienta para:</p>
+                <ul class="options">
+                    <li>a) El control estratégico.</li>
+                    <li>b) El control de gestión y el control operacional.</li>
+                    <li>c) La contabilidad financiera exclusivamente.</li>
+                    <li>d) Los inversores externos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El control de gestión y el control operacional.</p>
+                        <p><strong>Explicación:</strong> Proporciona información detallada sobre costos de productos, procesos y actividades, que es vital tanto para la toma de decisiones a nivel de gestión (ej. fijar precios, evaluar rentabilidad) como para el control de la eficiencia en las operaciones diarias.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>18. Un sistema de control de gestión es un sistema de control...</p>
+                <ul class="options">
+                    <li>a) Totalmente automático.</li>
+                    <li>b) Formal e informal.</li>
+                    <li>c) Exclusivamente financiero.</li>
+                    <li>d) Obligatorio por ley.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Formal e informal.</p>
+                        <p><strong>Explicación:</strong> Incluye elementos formales (presupuestos, sistemas de reporte, KPIs) y también elementos informales, como la cultura de la empresa, el estilo de liderazgo y la comunicación no estructurada, que también influyen en el comportamiento de las personas.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>19. ¿Cuál es la relación entre Estrategia y Control de Gestión?</p>
+                <ul class="options">
+                    <li>a) Son conceptos independientes.</li>
+                    <li>b) El control de gestión define la estrategia.</li>
+                    <li>c) La estrategia define qué es lo que el control de gestión debe medir y controlar.</li>
+                    <li>d) El control de gestión es más importante que la estrategia.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La estrategia define qué es lo que el control de gestión debe medir y controlar.</p>
+                        <p><strong>Explicación:</strong> La estrategia viene primero. El sistema de control de gestión se diseña y se implementa después, como un vehículo para asegurar que la estrategia se lleve a cabo con éxito. Si la estrategia es "ser el líder en calidad", el sistema de control deberá medir y premiar la calidad.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>20. La evaluación del desempeño de un jefe de división se enmarca dentro del:</p>
+                <ul class="options">
+                    <li>a) Control de Tareas.</li>
+                    <li>b) Control de Gestión.</li>
+                    <li>c) Control Estratégico.</li>
+                    <li>d) Control Externo.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Control de Gestión.</p>
+                        <p><strong>Explicación:</strong> La evaluación del rendimiento de los responsables de unidades de negocio (como una división) es una función clásica del control de gestión, ya que vincula los resultados de la unidad con los objetivos estratégicos y la responsabilidad del directivo.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>21. ¿Por qué el Control de Gestión no puede ser un sistema "enlatado" o estándar para todas las empresas?</p>
+                <ul class="options">
+                    <li>a) Porque las leyes fiscales son diferentes en cada país.</li>
+                    <li>b) Porque cada empresa tiene una estrategia, estructura y cultura únicas.</li>
+                    <li>c) Porque los sistemas informáticos son incompatibles entre sí.</li>
+                    <li>d) Porque los contadores prefieren diseñar sus propios sistemas.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Porque cada empresa tiene una estrategia, estructura y cultura únicas.</p>
+                        <p><strong>Explicación:</strong> Dado que el control de gestión debe estar alineado con la estrategia y la organización, debe ser un "traje a medida". Un sistema diseñado para una empresa que compite en costos será muy diferente al de una que compite en innovación.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>22. El control de gestión se preocupa por la eficiencia y la...</p>
+                <ul class="options">
+                    <li>a) Eficacia.</li>
+                    <li>b) Legalidad.</li>
+                    <li>c) Rapidez.</li>
+                    <li>d) Popularidad.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Eficacia.</p>
+                        <p><strong>Explicación:</strong> La eficiencia consiste en "hacer bien las cosas" (usar bien los recursos), mientras que la eficacia consiste en "hacer las cosas correctas" (alcanzar los objetivos). El control de gestión se preocupa por ambas dimensiones.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>23. ¿Cuál de estos elementos es MENOS probable que sea parte de un informe de control de gestión?</p>
+                <ul class="options">
+                    <li>a) Ventas del mes por producto.</li>
+                    <li>b) Nivel de satisfacción del cliente.</li>
+                    <li>c) El estado de flujos de efectivo auditado y publicado.</li>
+                    <li>d) Porcentaje de productos defectuosos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> El estado de flujos de efectivo auditado y publicado.</p>
+                        <p><strong>Explicación:</strong> Este es un informe típico de la contabilidad financiera, destinado a usuarios externos y preparado según normas contables. Un informe de gestión podría tener una proyección de flujo de caja, pero no el estado financiero oficial publicado.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>24. La principal diferencia entre el Control de Gestión y el Control de Tareas es:</p>
+                <ul class="options">
+                    <li>a) El nivel de detalle. El control de tareas es más agregado.</li>
+                    <li>b) El horizonte temporal. El control de gestión es más a largo plazo.</li>
+                    <li>c) El tipo de profesional que lo ejerce.</li>
+                    <li>d) El ámbito. El control de tareas es más amplio y menos específico.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El horizonte temporal. El control de gestión es más a largo plazo.</p>
+                        <p><strong>Explicación:</strong> El control de tareas se enfoca en el aquí y ahora (ej. ¿se está haciendo bien esta soldadura?), mientras que el control de gestión abarca periodos más largos (meses, trimestres, años) para evaluar el progreso hacia metas más amplias.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>25. Si una empresa decide que su estrategia es la innovación, el sistema de control de gestión debería enfocarse en medir y premiar...</p>
+                <ul class="options">
+                    <li>a) La reducción de costos de producción.</li>
+                    <li>b) El número de nuevos productos lanzados al mercado.</li>
+                    <li>c) La puntualidad en el pago de impuestos.</li>
+                    <li>d) El estricto cumplimiento de los procedimientos existentes.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El número de nuevos productos lanzados al mercado.</p>
+                        <p><strong>Explicación:</strong> Para que el sistema de control apoye la estrategia de innovación, debe medir y recompensar los resultados relacionados con ella, como el número de patentes, el porcentaje de ventas de nuevos productos o el tiempo de desarrollo de nuevos proyectos.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>26. El control de gestión es una responsabilidad de:</p>
+                <ul class="options">
+                    <li>a) Exclusivamente el departamento de contabilidad.</li>
+                    <li>b) Exclusivamente el Controller.</li>
+                    <li>c) Todos los directivos de la organización.</li>
+                    <li>d) Una empresa de consultoría externa.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Todos los directivos de la organización.</p>
+                        <p><strong>Explicación:</strong> Aunque el Controller diseña y mantiene el sistema, la responsabilidad de "controlar" recae en todos los gerentes y directivos, quienes utilizan el sistema para gestionar sus propias áreas de responsabilidad y tomar decisiones.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>27. ¿Qué es un "Centro de Responsabilidad"?</p>
+                <ul class="options">
+                    <li>a) Una unidad organizativa dirigida por un responsable.</li>
+                    <li>b) El departamento de recursos humanos.</li>
+                    <li>c) La oficina del director general.</li>
+                    <li>d) Un cliente importante de la empresa.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Una unidad organizativa dirigida por un responsable.</p>
+                        <p><strong>Explicación:</strong> Es un concepto fundamental en control de gestión. La empresa se divide en "centros" (como un departamento, una división o una fábrica) y se asigna un responsable que rinde cuentas por el desempeño de ese centro, medido por el sistema de control.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>28. El control de gestión se sitúa entre:</p>
+                <ul class="options">
+                    <li>a) La contabilidad financiera y la contabilidad de costos.</li>
+                    <li>b) La formulación de estrategias y el control de tareas.</li>
+                    <li>c) El marketing y las ventas.</li>
+                    <li>d) La producción y la logística.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La formulación de estrategias y el control de tareas.</p>
+                        <p><strong>Explicación:</strong> Actúa como un puente. Toma las estrategias de alto nivel y las traduce en objetivos y medidas que guían las operaciones, y luego supervisa que esas operaciones contribuyan a la estrategia, sin bajar al nivel de detalle del control de cada tarea individual.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>29. ¿Cuál de estas afirmaciones describe mejor la filosofía del control de gestión?</p>
+                <ul class="options">
+                    <li>a) "Vigilar y castigar".</li>
+                    <li>b) "Si no está roto, no lo arregles".</li>
+                    <li>c) "Lo que no se mide, no se puede gestionar".</li>
+                    <li>d) "El fin justifica los medios".</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> "Lo que no se mide, no se puede gestionar".</p>
+                        <p><strong>Explicación:</strong> Esta famosa frase de Peter Drucker captura la esencia del control de gestión. Se basa en la premisa de que para controlar y mejorar algo (sea la rentabilidad, la calidad o la satisfacción del cliente), primero debemos ser capaces de medirlo de forma fiable.</p>
+                    </div>
+                </details>
+            </li>
+
+            <li class="question">
+                <p>30. La interactividad es una característica del control de gestión que se refiere a:</p>
+                <ul class="options">
+                    <li>a) El uso de software y sistemas informáticos.</li>
+                    <li>b) El diálogo constante entre superiores y subordinados sobre los resultados y planes.</li>
+                    <li>c) La relación con clientes y proveedores.</li>
+                    <li>d) La automatización completa del proceso de control.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El diálogo constante entre superiores y subordinados sobre los resultados y planes.</p>
+                        <p><strong>Explicación:</strong> Un buen sistema de control no es solo un reporte que se envía. Es una herramienta para fomentar la comunicación, el debate sobre el rendimiento, el aprendizaje y el ajuste de los planes, involucrando a los directivos en un diálogo continuo.</p>
+                    </div>
+                </details>
+            </li>
+        </ol>
+    </div>
+
+    <div class="navigation">
+        <span class="nav-placeholder"></span>
+        <a href="index.html">Página Principal</a>
+        <a href="semana_2_estudio.html">Semana 2 &rarr;</a>
+    </div>
+
+</body>
+</html>

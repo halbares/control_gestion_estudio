@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Material de Estudio: Semana 4 - Control de Gestión</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2, h3, h4 {
+            color: #2c3e50;
+            border-bottom: 2px solid #8e44ad;
+            padding-bottom: 10px;
+        }
+        h1 { font-size: 2.5em; }
+        h2 { font-size: 2em; }
+        h3 { font-size: 1.5em; border-bottom-style: dashed; border-bottom-width: 1px; }
+        h4 { font-size: 1.2em; border-bottom: none; color: #8e44ad;}
+        .info-box {
+            background-color: #f4ecf7;
+            border-left: 5px solid #8e44ad;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .info-box h3 {
+            margin-top: 0;
+            color: #8e44ad;
+            border-bottom: none;
+        }
+        .quiz-section {
+            margin-top: 40px;
+        }
+        .question {
+            margin-bottom: 30px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .question p {
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .options {
+            list-style-type: none;
+            padding: 0;
+        }
+        .options li {
+            padding: 8px 0;
+        }
+        details {
+            margin-top: 15px;
+            background-color: #f1f1f1;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #8e44ad;
+        }
+        .explanation {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #dff0d8;
+            border: 1px solid #d6e9c6;
+            border-radius: 4px;
+            color: #3c763d;
+        }
+        .explanation .correct-answer {
+            font-weight: bold;
+        }
+        .formula {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 1.1em;
+            text-align: center;
+            margin: 15px 0;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 20px 0;
+            padding: 10px 0;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+        .navigation a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .navigation a:hover {
+            background-color: #eaf5fb;
+            text-decoration: none;
+        }
+        .nav-placeholder {
+            width: 120px; /* Adjust to balance the link width */
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navigation">
+        <a href="semana_3_estudio.html">&larr; Semana 3</a>
+        <a href="index.html">Página Principal</a>
+        <span class="nav-placeholder"></span>
+    </div>
+
+    <h1>Material de Estudio: Semana 4</h1>
+    <h2>El Presupuesto como Herramienta de Control y Análisis de Variaciones</h2>
+
+    <p>El presupuesto es la expresión cuantitativa de un plan de acción. Es una de las herramientas más importantes del control de gestión, ya que traduce la estrategia y los planes en términos financieros y operativos, permitiendo la coordinación, la asignación de recursos y, fundamentalmente, la evaluación del desempeño.</p>
+
+    <h3>1. El Rol y las Ventajas del Presupuesto</h3>
+    <p>Lejos de ser solo un ejercicio contable, el presupuesto cumple funciones vitales:</p>
+    <ul>
+        <li><strong>Promueve la planeación:</strong> Obliga a los gerentes a pensar en el futuro, anticipar problemas y establecer objetivos claros.</li>
+        <li><strong>Fomenta la coordinación y comunicación:</strong> Para elaborar un presupuesto, los diferentes departamentos deben hablar entre sí, asegurando que sus planes son coherentes.</li>
+        <li><strong>Sirve como marco de referencia para el control:</strong> Permite comparar los resultados reales con los planificados, identificando áreas que requieren atención.</li>
+        <li><strong>Asigna recursos:</strong> Determina qué recursos (dinero, personal, etc.) se destinarán a cada actividad.</li>
+        <li><strong>Motiva a los empleados:</strong> Un presupuesto bien elaborado, que se percibe como justo y alcanzable, puede ser un poderoso motivador.</li>
+    </ul>
+
+    <div class="info-box">
+        <h3>Relación Estrategia-Planes-Presupuesto</h3>
+        <p>Estos tres elementos están intrínsecamente ligados. La <strong>estrategia</strong> define la dirección a largo plazo. Los <strong>planes</strong> detallan las acciones para seguir esa dirección. El <strong>presupuesto</strong> asigna los recursos necesarios para ejecutar esos planes. A su vez, el presupuesto proporciona retroalimentación sobre la viabilidad de los planes y la estrategia.</p>
+    </div>
+
+    <h3>2. Presupuesto Estático vs. Presupuesto Flexible</h3>
+    <p>Esta es una distinción crucial para el control. La diferencia principal radica en cómo tratan el nivel de actividad (ej. unidades producidas y vendidas).</p>
+    
+    <h4>Presupuesto Estático</h4>
+    <ul>
+        <li>Se prepara para <strong>un único nivel de actividad</strong> planificado (ej. para 10,000 unidades).</li>
+        <li>No se ajusta durante el período, sin importar el nivel de actividad real.</li>
+        <li><strong>Utilidad:</strong> Es útil para la planificación antes de que comience el período.</li>
+        <li><strong>Problema:</strong> Es poco útil para el control y la evaluación del desempeño si el nivel de actividad real es diferente al planificado. Comparar costos reales de 12,000 unidades con un presupuesto para 10,000 es como comparar manzanas con naranjas.</li>
+    </ul>
+
+    <h4>Presupuesto Flexible</h4>
+    <ul>
+        <li>Se prepara de tal forma que se puede <strong>ajustar a diferentes niveles de actividad</strong>.</li>
+        <li>Para el control, se ajusta al <strong>nivel de actividad real</strong> alcanzado. Es decir, calcula los ingresos y costos que se *deberían* haber tenido para el nivel de actividad real.</li>
+        <li><strong>Utilidad:</strong> Es mucho más útil para el control, ya que proporciona una base de comparación más relevante y justa. Permite aislar las verdaderas causas de las desviaciones.</li>
+    </ul>
+
+    <h3>3. Análisis de Variaciones (o Desviaciones)</h3>
+    <p>Una variación es simplemente la diferencia entre un resultado real y un monto presupuestado. El análisis de estas variaciones es el corazón del control presupuestario.</p>
+
+    <h4>Variación del Presupuesto Estático (Nivel 0)</h4>
+    <p>Es el análisis más simple. Compara la utilidad real con la utilidad del presupuesto estático original.</p>
+    <div class="formula">Variación Total = Utilidad Real - Utilidad Presupuesto Estático</div>
+    <p>Esta variación es poco informativa porque mezcla dos efectos: el efecto de vender más o menos de lo planeado (variación de volumen) y el efecto de gestionar los precios y costos de manera más o menos eficiente (variación del presupuesto flexible).</p>
+
+    <div class="info-box">
+        <h3>Desglose de la Variación Total (Nivel 1)</h3>
+        <p>Para un análisis más útil, la variación total del presupuesto estático se descompone en dos partes, usando el presupuesto flexible como puente:</p>
+        <ol>
+            <li><strong>Variación del Presupuesto Flexible:</strong> Compara los resultados reales con lo que se debería haber gastado/ingresado (presupuesto flexible) para el nivel de actividad real. Mide la <strong>eficiencia</strong> en la gestión de precios y costos.
+            <div class="formula">(Resultados Reales) - (Presupuesto Flexible para la Actividad Real)</div>
+            </li>
+            <li><strong>Variación en Volumen de Actividad:</strong> Compara el presupuesto flexible con el presupuesto estático. Mide el impacto en la utilidad por haber vendido más o menos de lo planeado. Mide la <strong>eficacia</strong> en alcanzar el nivel de ventas.
+            <div class="formula">(Presupuesto Flexible para la Actividad Real) - (Presupuesto Estático)</div>
+            </li>
+        </ol>
+        <p>La suma de estas dos variaciones es igual a la Variación Total del Presupuesto Estático.</p>
+    </div>
+
+    <h4>Análisis de Variaciones de Precio y Eficiencia (Nivel 2)</h4>
+    <p>La Variación del Presupuesto Flexible se puede desglosar aún más para entender sus causas raíz, especialmente para los costos variables como materiales directos o mano de obra directa.</p>
+    <ul>
+        <li><strong>Variación en Precio:</strong> Mide si se pagó más o menos de lo esperado por cada unidad de insumo (ej. por kg de material o por hora de trabajo).
+        <div class="formula">(Precio Real - Precio Estándar) x Cantidad Real de Insumo</div>
+        </li>
+        <li><strong>Variación en Eficiencia (o Uso):</strong> Mide si se usó más o menos insumo de lo esperado para la producción real.
+        <div class="formula">(Cantidad Real de Insumo - Cantidad Estándar Permitida) x Precio Estándar</div>
+        </li>
+    </ul>
+
+    <div class="quiz-section">
+        <h2>Prueba de Autoevaluación</h2>
+        <p>Comprueba tus conocimientos sobre los conceptos de la Semana 4.</p>
+        <ol>
+            <li class="question">
+                <p>1. ¿Cuál es la principal ventaja de un presupuesto flexible sobre uno estático para evaluar el desempeño?</p>
+                <ul class="options">
+                    <li>a) El presupuesto estático es más fácil de calcular.</li>
+                    <li>b) El presupuesto flexible se ajusta al nivel de actividad real, proporcionando una comparación más justa y significativa.</li>
+                    <li>c) El presupuesto estático considera las variaciones en precios.</li>
+                    <li>d) El presupuesto flexible solo se puede usar en empresas de servicios.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El presupuesto flexible se ajusta al nivel de actividad real, proporcionando una comparación más justa y significativa.</p>
+                        <p><strong>Explicación:</strong> Al ajustarse al volumen real de producción/ventas, el presupuesto flexible permite comparar "manzanas con manzanas", aislando las desviaciones que se deben a la gestión de costos y precios de aquellas que se deben simplemente a un cambio en el volumen.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>2. La "Variación en Volumen de Actividad" mide el impacto en la utilidad debido a:</p>
+                <ul class="options">
+                    <li>a) Pagar un precio más alto por los materiales.</li>
+                    <li>b) Usar más horas de mano de obra de las esperadas.</li>
+                    <li>c) La diferencia entre el nivel de actividad real y el nivel de actividad planificado en el presupuesto estático.</li>
+                    <li>d) Un aumento inesperado en los costos fijos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La diferencia entre el nivel de actividad real y el nivel de actividad planificado en el presupuesto estático.</p>
+                        <p><strong>Explicación:</strong> Esta variación cuantifica cuánto de la diferencia total en la utilidad se debe únicamente al hecho de haber vendido más o menos unidades de las que se planearon originalmente. Mide la eficacia para alcanzar el objetivo de ventas.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>3. Una variación de precio de materiales directos favorable indica que:</p>
+                <ul class="options">
+                    <li>a) Se usaron menos materiales de los esperados.</li>
+                    <li>b) El precio real pagado por los materiales fue menor que el precio estándar presupuestado.</li>
+                    <li>c) Se vendieron más unidades de las esperadas.</li>
+                    <li>d) El precio real pagado por los materiales fue mayor que el precio estándar presupuestado.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El precio real pagado por los materiales fue menor que el precio estándar presupuestado.</p>
+                        <p><strong>Explicación:</strong> Una variación es "favorable" (F) si aumenta la utilidad. Pagar menos de lo previsto por los insumos reduce los costos y, por lo tanto, aumenta la utilidad, generando una variación de precio favorable.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>4. ¿Qué tipo de presupuesto es más adecuado para una empresa que opera en un entorno muy volátil e incierto?</p>
+                <ul class="options">
+                    <li>a) Un presupuesto estático y rígido.</li>
+                    <li>b) Un presupuesto flexible o variable.</li>
+                    <li>c) Un presupuesto solo de ingresos.</li>
+                    <li>d) Ningún presupuesto, es mejor no planificar.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Un presupuesto flexible o variable.</p>
+                        <p><strong>Explicación:</strong> En un entorno cambiante, es muy probable que el nivel de actividad real difiera del planificado. Un presupuesto flexible permite adaptar los planes y evaluar el desempeño de manera coherente con las circunstancias reales.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>5. La Variación en Eficiencia de la mano de obra directa mide:</p>
+                <ul class="options">
+                    <li>a) Si la tarifa salarial por hora fue mayor o menor que la estándar.</li>
+                    <li>b) Si se utilizaron más o menos horas de trabajo de las que se deberían haber utilizado para la producción real.</li>
+                    <li>c) Si el precio de venta del producto final fue mayor o menor al esperado.</li>
+                    <li>d) Si los costos fijos totales fueron mayores o menores a los presupuestados.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Si se utilizaron más o menos horas de trabajo de las que se deberían haber utilizado para la producción real.</p>
+                        <p><strong>Explicación:</strong> Esta variación se enfoca en el uso de los recursos. Compara la cantidad real de horas trabajadas con la cantidad estándar de horas que se deberían haber empleado para el nivel de producción alcanzado, midiendo la productividad de la mano de obra.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>6. ¿Cuál de las siguientes es una ventaja de la elaboración de presupuestos?</p>
+                <ul class="options">
+                    <li>a) Garantiza que la empresa siempre tendrá utilidades.</li>
+                    <li>b) Elimina la necesidad de la supervisión gerencial.</li>
+                    <li>c) Fomenta la coordinación y comunicación entre departamentos.</li>
+                    <li>d) Se elabora una sola vez y nunca necesita ser revisado.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Fomenta la coordinación y comunicación entre departamentos.</p>
+                        <p><strong>Explicación:</strong> Para crear un presupuesto maestro, el departamento de ventas debe comunicarse con el de producción, producción con compras, y todos con finanzas. Este proceso obliga a las diferentes partes de la organización a trabajar de manera coordinada.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>7. La suma de la Variación del Presupuesto Flexible y la Variación en Volumen de Actividad es igual a:</p>
+                <ul class="options">
+                    <li>a) La Variación en Precio.</li>
+                    <li>b) La Variación en Eficiencia.</li>
+                    <li>c) La Variación Total del Presupuesto Estático.</li>
+                    <li>d) Los ingresos por ventas reales.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La Variación Total del Presupuesto Estático.</p>
+                        <p><strong>Explicación:</strong> Este es el desglose de Nivel 1. La diferencia total entre la utilidad real y la presupuestada originalmente se puede descomponer en la parte que se debe a la eficiencia en la gestión (variación del presupuesto flexible) y la parte que se debe al cambio en el volumen de ventas (variación en volumen).</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>8. El punto de partida usual para la elaboración de un presupuesto maestro es:</p>
+                <ul class="options">
+                    <li>a) El presupuesto de gastos de administración.</li>
+                    <li>b) El presupuesto de efectivo.</li>
+                    <li>c) El presupuesto de ventas.</li>
+                    <li>d) El presupuesto de compras de materiales.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> El presupuesto de ventas.</p>
+                        <p><strong>Explicación:</strong> El pronóstico de ventas es el pilar de todo el proceso presupuestario. La cantidad de unidades que se espera vender determina cuántas se deben producir, cuántos materiales comprar, cuántas horas de mano de obra se necesitarán, etc.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>9. Una variación desfavorable (D) en la utilidad significa que:</p>
+                <ul class="options">
+                    <li>a) La utilidad real fue mayor que la utilidad presupuestada.</li>
+                    <li>b) La utilidad real fue menor que la utilidad presupuestada.</li>
+                    <li>c) Los costos reales fueron menores que los costos presupuestados.</li>
+                    <li>d) Los ingresos reales fueron mayores que los ingresos presupuestados.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La utilidad real fue menor que la utilidad presupuestada.</p>
+                        <p><strong>Explicación:</strong> Una variación es "desfavorable" si tiene un impacto negativo en la utilidad. Esto ocurre cuando los ingresos son menores a lo esperado o los costos son mayores a lo esperado, resultando en una utilidad final más baja.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>10. ¿Qué información es necesaria para elaborar un presupuesto flexible?</p>
+                <ul class="options">
+                    <li>a) Únicamente los costos fijos totales.</li>
+                    <li>b) La fórmula presupuestaria, que distingue entre costos fijos y costos variables por unidad.</li>
+                    <li>c) Solo los resultados reales del período anterior.</li>
+                    <li>d) La opinión del gerente de ventas.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La fórmula presupuestaria, que distingue entre costos fijos y costos variables por unidad.</p>
+                        <p><strong>Explicación:</strong> Para poder "flexibilizar" el presupuesto, se necesita saber cómo se comportan los costos. La fórmula (Costos Totales = Costos Fijos Totales + (Costo Variable por Unidad * Nivel de Actividad)) permite calcular los costos esperados para cualquier nivel de actividad.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>11. El análisis de variaciones es un método de control que se alinea con el principio de:</p>
+                <ul class="options">
+                    <li>a) Gestión por excepción.</li>
+                    <li>b) Burocracia pura.</li>
+                    <li>c) Liderazgo autocrático.</li>
+                    <li>d) Descentralización total.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Gestión por excepción.</p>
+                        <p><strong>Explicación:</strong> Este principio sugiere que los gerentes deben centrar su atención en las áreas donde los resultados reales difieren significativamente de los planificados (las "excepciones"). El análisis de variaciones es la herramienta que permite identificar precisamente esas áreas.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>12. Si la cantidad real de materiales usados fue mayor que la cantidad estándar permitida para la producción real, la variación en eficiencia de materiales será:</p>
+                <ul class="options">
+                    <li>a) Favorable.</li>
+                    <li>b) Desfavorable.</li>
+                    <li>c) Cero.</li>
+                    <li>d) No se puede determinar.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Desfavorable.</p>
+                        <p><strong>Explicación:</strong> Usar más insumos de los que se deberían haber usado significa que hubo desperdicio o ineficiencia. Esto aumenta los costos reales por encima de los costos estándar, generando un impacto negativo en la utilidad y, por tanto, una variación desfavorable.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>13. Los presupuestos que se incluyen en el Balance General presupuestado, como el de capital y efectivo, se conocen como:</p>
+                <ul class="options">
+                    <li>a) Presupuestos operativos.</li>
+                    <li>b) Presupuestos financieros.</li>
+                    <li>c) Presupuestos estáticos.</li>
+                    <li>d) Presupuestos flexibles.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Presupuestos financieros.</p>
+                        <p><strong>Explicación:</strong> El presupuesto maestro se divide en dos grandes partes: el presupuesto operativo (que culmina en el estado de resultados presupuestado) y el presupuesto financiero (que se enfoca en el balance general y el estado de flujo de efectivo).</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>14. La Variación del Presupuesto Flexible es la suma de:</p>
+                <ul class="options">
+                    <li>a) La variación en volumen y la variación total.</li>
+                    <li>b) La variación en precio y la variación en eficiencia.</li>
+                    <li>c) Los costos fijos y los costos variables.</li>
+                    <li>d) Los ingresos reales y los costos reales.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> La variación en precio y la variación en eficiencia.</p>
+                        <p><strong>Explicación:</strong> Este es el desglose de Nivel 2. La diferencia entre el costo real y el costo flexible se puede deber a dos razones: se pagó un precio diferente por los insumos (variación precio) o se usó una cantidad diferente de insumos (variación eficiencia).</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>15. ¿Qué tipo de presupuesto se elabora para un único nivel de actividad y no permite ajustes?</p>
+                <ul class="options">
+                    <li>a) Presupuesto flexible.</li>
+                    <li>b) Presupuesto variable.</li>
+                    <li>c) Presupuesto estático.</li>
+                    <li>d) Presupuesto maestro.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Presupuesto estático.</p>
+                        <p><strong>Explicación:</strong> Por definición, el presupuesto estático (también llamado fijo o rígido) se calcula para un solo nivel de producción/ventas y no se cambia, independientemente de que la actividad real sea mayor o menor.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>16. Una de las principales limitaciones de los presupuestos es que:</p>
+                <ul class="options">
+                    <li>a) Son demasiado simples de preparar.</li>
+                    <li>b) Están basados en estimaciones y pueden volverse obsoletos si el entorno cambia drásticamente.</li>
+                    <li>c) Solo son útiles para empresas manufactureras.</li>
+                    <li>d) No tienen relación con la estrategia de la empresa.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Están basados en estimaciones y pueden volverse obsoletos si el entorno cambia drásticamente.</p>
+                        <p><strong>Explicación:</strong> Un presupuesto es una predicción del futuro. Si ocurren eventos inesperados (una crisis económica, la entrada de un nuevo competidor), las estimaciones originales pueden perder validez, lo que requiere flexibilidad y revisión.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>17. La responsabilidad de la preparación del presupuesto recae en:</p>
+                <ul class="options">
+                    <li>a) Exclusivamente en el departamento de contabilidad.</li>
+                    <li>b) Exclusivamente en el director general.</li>
+                    <li>c) Todos los niveles de la gerencia, en un proceso coordinado.</li>
+                    <li>d) Una firma de auditores externos.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Todos los niveles de la gerencia, en un proceso coordinado.</p>
+                        <p><strong>Explicación:</strong> Aunque el departamento de finanzas o el controller suelen coordinar el proceso, la información y las estimaciones provienen de los gerentes de cada área (ventas, producción, etc.), ya que son ellos quienes mejor conocen sus operaciones.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>18. ¿Qué indica una variación en volumen de ventas favorable?</p>
+                <ul class="options">
+                    <li>a) Que el precio de venta real fue mayor al presupuestado.</li>
+                    <li>b) Que los costos variables por unidad fueron menores a los presupuestados.</li>
+                    <li>c) Que el número de unidades vendidas fue mayor al del presupuesto estático.</li>
+                    <li>d) Que los costos fijos fueron menores a los esperados.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Que el número de unidades vendidas fue mayor al del presupuesto estático.</p>
+                        <p><strong>Explicación:</strong> Una variación de volumen favorable significa que la empresa fue más eficaz de lo esperado en alcanzar su meta de ventas, lo que generalmente tiene un impacto positivo en el margen de contribución total y la utilidad.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>19. El análisis de variaciones de Nivel 0 (Utilidad Real vs. Utilidad Estática) es útil para:</p>
+                <ul class="options">
+                    <li>a) Entender en detalle las causas de las desviaciones.</li>
+                    <li>b) Evaluar la eficiencia del gerente de producción.</li>
+                    <li>c) Obtener una primera señal de que el resultado fue diferente al plan, pero no explica el porqué.</li>
+                    <li>d) Calcular la variación en precio de la mano de obra.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Obtener una primera señal de que el resultado fue diferente al plan, pero no explica el porqué.</p>
+                        <p><strong>Explicación:</strong> Es el análisis más simple y menos informativo. Simplemente nos dice si ganamos más o menos de lo planeado, pero no nos permite saber si fue por vender más, por controlar mejor los costos, por un cambio en los precios, o una combinación de todo.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>20. Para calcular la variación en eficiencia de un insumo, se necesita multiplicar la diferencia de cantidades por:</p>
+                <ul class="options">
+                    <li>a) El precio real del insumo.</li>
+                    <li>b) El precio estándar del insumo.</li>
+                    <li>c) La cantidad real del insumo.</li>
+                    <li>d) La cantidad estándar del insumo.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> El precio estándar del insumo.</p>
+                        <p><strong>Explicación:</strong> Para aislar el efecto de la eficiencia (uso de cantidades), se debe usar el precio estándar o presupuestado. Si se usara el precio real, se estaría mezclando el efecto de la eficiencia con el efecto del precio.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>21. ¿Cuál de los siguientes presupuestos forma parte de los presupuestos operativos?</p>
+                <ul class="options">
+                    <li>a) Presupuesto de efectivo.</li>
+                    <li>b) Presupuesto de gastos de capital.</li>
+                    <li>c) Presupuesto de producción.</li>
+                    <li>d) Balance general presupuestado.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Presupuesto de producción.</p>
+                        <p><strong>Explicación:</strong> Los presupuestos operativos se relacionan con el estado de resultados. Incluyen ventas, producción, materiales, mano de obra, gastos indirectos y gastos de administración y ventas. Los otros tres son presupuestos financieros.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>22. Una variación de precio de mano de obra desfavorable puede ser causada por:</p>
+                <ul class="options">
+                    <li>a) Contratar personal con menos experiencia a una tarifa menor.</li>
+                    <li>b) Una negociación sindical que resultó en un aumento salarial no previsto.</li>
+                    <li>c) Una mejora en la eficiencia que redujo las horas de trabajo.</li>
+                    <li>d) Una disminución en la demanda del producto.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: b)</span> Una negociación sindical que resultó en un aumento salarial no previsto.</p>
+                        <p><strong>Explicación:</strong> Una variación de precio de mano de obra desfavorable significa que la tarifa salarial real por hora fue mayor que la estándar. Un aumento salarial inesperado es una causa directa de este tipo de variación.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>23. El presupuesto que detalla las entradas y salidas de dinero esperadas es el:</p>
+                <ul class="options">
+                    <li>a) Presupuesto de ventas.</li>
+                    <li>b) Estado de resultados presupuestado.</li>
+                    <li>c) Presupuesto de efectivo.</li>
+                    <li>d) Presupuesto de producción.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Presupuesto de efectivo.</p>
+                        <p><strong>Explicación:</strong> Este presupuesto es crucial para gestionar la liquidez. Se enfoca exclusivamente en los flujos de caja (cobros y pagos), que no siempre coinciden en el tiempo con los ingresos y gastos del estado de resultados.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>24. Si la utilidad real es de $50,000, la utilidad del presupuesto flexible es de $45,000 y la del presupuesto estático es de $40,000, la variación del presupuesto flexible es:</p>
+                <ul class="options">
+                    <li>a) $5,000 Favorable.</li>
+                    <li>b) $5,000 Desfavorable.</li>
+                    <li>c) $10,000 Favorable.</li>
+                    <li>d) $10,000 Desfavorable.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> $5,000 Favorable.</p>
+                        <p><strong>Explicación:</strong> La variación del presupuesto flexible se calcula como (Utilidad Real - Utilidad del Presupuesto Flexible). En este caso, $50,000 - $45,000 = $5,000. Como la utilidad real fue mayor que la que debería haber sido según el presupuesto flexible, la variación es favorable.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>25. En el mismo caso anterior, la variación en volumen de actividad es:</p>
+                <ul class="options">
+                    <li>a) $5,000 Favorable.</li>
+                    <li>b) $5,000 Desfavorable.</li>
+                    <li>c) $10,000 Favorable.</li>
+                    <li>d) $10,000 Desfavorable.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> $5,000 Favorable.</p>
+                        <p><strong>Explicación:</strong> La variación en volumen se calcula como (Utilidad del Presupuesto Flexible - Utilidad del Presupuesto Estático). En este caso, $45,000 - $40,000 = $5,000. Como la utilidad ajustada por volumen fue mayor que la estática, significa que el mayor volumen de ventas tuvo un impacto positivo, por lo que es favorable.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>26. Una variación en eficiencia de materiales desfavorable podría ser causada por:</p>
+                <ul class="options">
+                    <li>a) Una negociación exitosa que redujo el precio de compra.</li>
+                    <li>b) La compra de materiales de mayor calidad que reducen el desperdicio.</li>
+                    <li>c) La contratación de trabajadores poco capacitados que desperdician más material.</li>
+                    <li>d) Un aumento en el precio de venta del producto final.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> La contratación de trabajadores poco capacitados que desperdician más material.</p>
+                        <p><strong>Explicación:</strong> Una variación en eficiencia desfavorable significa que se usó más material del estándar. Un personal con poca pericia es una causa común de ineficiencias, roturas y desperdicios, lo que lleva a consumir más insumos.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>27. El control de gestión presupuestario es relevante para:</p>
+                <ul class="options">
+                    <li>a) Solo para el área de finanzas.</li>
+                    <li>b) Solo para el nivel operativo.</li>
+                    <li>c) Para todos los niveles de la organización, desde el directivo hasta el operativo.</li>
+                    <li>d) Solo para empresas en quiebra.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Para todos los niveles de la organización, desde el directivo hasta el operativo.</p>
+                        <p><strong>Explicación:</strong> La alta dirección usa el presupuesto para el control estratégico, los gerentes de nivel medio para controlar sus divisiones o departamentos, y los supervisores de primera línea para controlar las operaciones diarias. Es una herramienta transversal.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>28. ¿Qué permite el análisis de variaciones de Nivel 2 (precio y eficiencia)?</p>
+                <ul class="options">
+                    <li>a) Asignar responsabilidades de forma más precisa.</li>
+                    <li>b) Simplificar el proceso de control.</li>
+                    <li>c) Eliminar la necesidad de un presupuesto estático.</li>
+                    <li>d) Confirmar que la estrategia de la empresa es correcta.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: a)</span> Asignar responsabilidades de forma más precisa.</p>
+                        <p><strong>Explicación:</strong> Al separar la variación de precio de la de eficiencia, se puede determinar si una desviación en costos fue responsabilidad del departamento de compras (que negocia los precios) o del de producción (que usa los insumos). Esto permite un control más justo y acciones correctivas más enfocadas.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>29. El presupuesto que se resume en un Estado de Ganancias y Pérdidas presupuestado es el:</p>
+                <ul class="options">
+                    <li>a) Presupuesto de efectivo.</li>
+                    <li>b) Presupuesto de capital.</li>
+                    <li>c) Presupuesto operativo.</li>
+                    <li>d) Presupuesto de personal.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Presupuesto operativo.</p>
+                        <p><strong>Explicación:</strong> El presupuesto operativo incluye todos los presupuestos relacionados con la generación de ingresos y los costos de operación (ventas, producción, gastos de adm. y vtas.). Su resultado final es la utilidad operativa, que es la línea principal del estado de resultados.</p>
+                    </div>
+                </details>
+            </li>
+            <li class="question">
+                <p>30. El objetivo final del control presupuestario y el análisis de variaciones es:</p>
+                <ul class="options">
+                    <li>a) Encontrar culpables y aplicar sanciones.</li>
+                    <li>b) Corregir el presupuesto para que coincida con los resultados reales.</li>
+                    <li>c) Entender las causas de las desviaciones para tomar acciones correctivas y mejorar la planeación futura.</li>
+                    <li>d) Generar más informes para la alta dirección.</li>
+                </ul>
+                <details>
+                    <summary>Ver respuesta y explicación</summary>
+                    <div class="explanation">
+                        <p><span class="correct-answer">Respuesta correcta: c)</span> Entender las causas de las desviaciones para tomar acciones correctivas y mejorar la planeación futura.</p>
+                        <p><strong>Explicación:</strong> El control no es un fin en sí mismo. Su propósito es ser una herramienta de aprendizaje y mejora continua. Al entender por qué ocurrieron las desviaciones, la gerencia puede corregir problemas actuales y hacer pronósticos más precisos en el futuro.</p>
+                    </div>
+                </details>
+            </li>
+        </ol>
+    </div>
+
+    <div class="navigation">
+        <a href="semana_3_estudio.html">&larr; Semana 3</a>
+        <a href="index.html">Página Principal</a>
+        <span class="nav-placeholder"></span>
+    </div>
+
+</body>
+</html>
